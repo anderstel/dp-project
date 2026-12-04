@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature number="129A" base_url="https://wals.info/" name="Hand and Arm">
+  <description>
+    <url>https://wals.info/feature/129A.xml</url>
+    <timestamp>2026-11-18T08:36:52.199180+00:00</timestamp>
+  </description>
+    <v numeric="1" description="Identical" icon_id="cffff00" icon_url="https://wals.info/clld-static/icons/cffff00.png" zindex="0">
+      <l c="xoo" n="!Xóõ" lng="21.5" lat="-24.0"/>
+      <l c="arx" n="&amp;#39;Are&amp;#39;are" lng="161.166666667" lat="-9.25"/>
+      <l c="ain" n="Ainu" lng="143.0" lat="43.0"/>
+      <l c="amh" n="Amharic" lng="38.0" lat="10.0"/>
+      <l c="apj" n="Apache (Jicarilla)" lng="-104.0" lat="36.5833333333"/>
+      <l c="apw" n="Apache (Western)" lng="-110.0" lat="33.75"/>
+      <l c="amr" n="Arabic (Moroccan)" lng="-6.0" lat="34.0"/>
+      <l c="arw" n="Armenian (Western)" lng="43.5" lat="38.5"/>
+      <l c="aro" n="Arosi" lng="161.333333333" lat="-10.25"/>
+      <l c="awa" n="Awa" lng="145.75" lat="-6.66666666667"/>
+      <l c="aym" n="Aymara (Central)" lng="-69.0" lat="-17.0"/>
+      <l c="ayn" n="Aynu" lng="76.0" lat="39.5"/>
+      <l c="aze" n="Azerbaijani" lng="48.5" lat="40.5"/>
+      <l c="blj" n="Baale" lng="34.5" lat="6.5"/>
+      <l c="bgr" n="Bagiro" lng="20.5833333333" lat="4.33333333333"/>
+      <l c="bam" n="Bambara" lng="-7.5" lat="12.5"/>
+      <l c="blr" n="Belorussian" lng="28.0" lat="54.0"/>
+      <l c="bnq" n="Beng" lng="-4.25" lat="7.83333333333"/>
+      <l c="bla" n="Blackfoot" lng="-112.666666667" lat="50.0"/>
+      <l c="btk" n="Bontok" lng="120.916666667" lat="17.0833333333"/>
+      <l c="brc" n="Boruca" lng="-83.25" lat="8.83333333333"/>
+      <l c="cab" n="Cabécar" lng="-83.4166666667" lat="9.75"/>
+      <l c="cah" n="Cahuilla" lng="-116.25" lat="33.5"/>
+      <l c="cak" n="Cakchiquel" lng="-91.0" lat="14.5"/>
+      <l c="car" n="Carib" lng="-56.0" lat="5.5"/>
+      <l c="crl" n="Carolinian" lng="145.75" lat="15.2"/>
+      <l c="ctw" n="Catawba" lng="-80.5" lat="35.5"/>
+      <l c="cay" n="Cayapa" lng="-79.0" lat="0.666666666667"/>
+      <l c="chw" n="Cham (Western)" lng="105.5" lat="12.0"/>
+      <l c="cha" n="Chamorro" lng="144.75" lat="13.45"/>
+      <l c="ctt" n="Chatino (Tataltepec)" lng="-97.5833333333" lat="16.1666666667"/>
+      <l c="chl" n="Chehalis (Upper)" lng="-123.0" lat="46.5833333333"/>
+      <l c="cyn" n="Cheyenne" lng="-95.0" lat="47.0"/>
+      <l c="cck" n="Chickasaw" lng="-88.0" lat="34.0"/>
+      <l c="csf" n="Chinantec (San Felipe Usila)" lng="-96.5" lat="17.9166666667"/>
+      <l c="cch" n="Chocho" lng="-97.4166666667" lat="17.6666666667"/>
+      <l c="col" n="Chol" lng="-92.5" lat="17.75"/>
+      <l c="cho" n="Chontal (Highland)" lng="-95.75" lat="16.25"/>
+      <l c="cmy" n="Chontal Maya" lng="-92.5833333333" lat="18.1666666667"/>
+      <l c="chr" n="Chrau" lng="107.5" lat="10.75"/>
+      <l c="chj" n="Chuj" lng="-91.5833333333" lat="15.9166666667"/>
+      <l c="cin" n="Chumash (Ineseño)" lng="-120.25" lat="34.6666666667"/>
+      <l c="cuu" n="Chuukese" lng="151.75" lat="7.33333333333"/>
+      <l c="ccp" n="Cocopa" lng="-115.0" lat="32.3333333333"/>
+      <l c="cof" n="Cofán" lng="-77.1666666667" lat="0.166666666667"/>
+      <l c="cmc" n="Comecrudo" lng="-99.0" lat="25.8333333333"/>
+      <l c="cor" n="Cora" lng="-104.833333333" lat="22.1666666667"/>
+      <l c="cze" n="Czech" lng="15.0" lat="50.0"/>
+      <l c="dam" n="Damana" lng="-73.5" lat="11.0"/>
+      <l c="die" n="Diegueño (Mesa Grande)" lng="-116.166666667" lat="32.6666666667"/>
+      <l c="csk" n="Diola-Kasa" lng="-16.75" lat="12.5"/>
+      <l c="dca" n="Dumagat (Casiguran)" lng="122.0" lat="16.3333333333"/>
+      <l c="efi" n="Efik" lng="8.5" lat="4.91666666667"/>
+      <l c="eka" n="Ekari" lng="135.5" lat="-3.83333333333"/>
+      <l c="ena" n="Enga" lng="143.666666667" lat="-5.5"/>
+      <l c="eud" n="Eudeve" lng="-109.666666667" lat="29.1666666667"/>
+      <l c="for" n="Fore" lng="145.5" lat="-6.75"/>
+      <l c="fut" n="Futuna-Aniwa" lng="170.216666667" lat="-19.5333333333"/>
+      <l c="gad" n="Gade" lng="7.41666666667" lat="8.66666666667"/>
+      <l c="geo" n="Georgian" lng="44.0" lat="42.0"/>
+      <l c="git" n="Gitksan" lng="-127.75" lat="55.3333333333"/>
+      <l c="gul" n="Gula (in Central African Republic)" lng="22.5" lat="9.5"/>
+      <l c="grm" n="Gurma" lng="1.0" lat="12.25"/>
+      <l c="gku" n="Gününa Küne" lng="-67.0" lat="-41.0"/>
+      <l c="hau" n="Hausa" lng="7.0" lat="12.0"/>
+      <l c="haw" n="Hawaiian" lng="-155.5" lat="19.5833333333"/>
+      <l c="hop" n="Hopi" lng="-110.0" lat="36.0"/>
+      <l c="hui" n="Huichol" lng="-104.0" lat="22.0"/>
+      <l c="ifu" n="Ifugao (Batad)" lng="121.083333333" lat="16.8333333333"/>
+      <l c="igb" n="Igbo" lng="7.33333333333" lat="6.0"/>
+      <l c="ika" n="Ika" lng="-73.75" lat="10.6666666667"/>
+      <l c="ilo" n="Ilocano" lng="121.0" lat="16.0"/>
+      <l c="itw" n="Itawis" lng="121.5" lat="17.75"/>
+      <l c="itz" n="Itzaj" lng="-89.8333333333" lat="17.0"/>
+      <l c="ixi" n="Ixil" lng="-91.0" lat="15.5"/>
+      <l c="jak" n="Jakaltek" lng="-91.6666666667" lat="15.6666666667"/>
+      <l c="jpn" n="Japanese" lng="140.0" lat="37.0"/>
+      <l c="jeh" n="Jeh" lng="107.833333333" lat="15.1666666667"/>
+      <l c="jmo" n="Jur Mödö" lng="30.0" lat="6.0"/>
+      <l c="kdz" n="Kadazan" lng="117.166666667" lat="5.91666666667"/>
+      <l c="kmk" n="Kalmyk" lng="83.0" lat="44.0"/>
+      <l c="kea" n="Kanjobal (Eastern)" lng="-91.6666666667" lat="15.3333333333"/>
+      <l c="kwe" n="Kanjobal (Western)" lng="-91.8333333333" lat="15.8333333333"/>
+      <l c="kky" n="Kankanay" lng="120.583333333" lat="16.75"/>
+      <l c="knr" n="Kanuri" lng="13.0" lat="12.0"/>
+      <l c="kpn" n="Kapingamarangi" lng="154.75" lat="1.05"/>
+      <l c="kaz" n="Kazakh" lng="70.0" lat="50.0"/>
+      <l c="khk" n="Khakas" lng="90.0" lat="53.0"/>
+      <l c="khg" n="Khaling" lng="86.6666666667" lat="27.5"/>
+      <l c="kha" n="Khalkha" lng="105.0" lat="47.0"/>
+      <l c="kmh" n="Kham" lng="82.75" lat="28.5"/>
+      <l c="khm" n="Khmer" lng="105.0" lat="12.5"/>
+      <l c="klw" n="Kiliwa" lng="-115.666666667" lat="31.3333333333"/>
+      <l c="kio" n="Kiowa" lng="-99.0" lat="37.0"/>
+      <l c="kis" n="Kisi" lng="-10.1666666667" lat="8.83333333333"/>
+      <l c="ktb" n="Kituba" lng="17.5" lat="-5.0"/>
+      <l c="kon" n="Kongo" lng="15.0" lat="-5.0"/>
+      <l c="kje" n="Koreguaje" lng="-75.5" lat="1.0"/>
+      <l c="kfe" n="Koromfe" lng="-0.916666666667" lat="14.25"/>
+      <l c="kos" n="Kosraean" lng="163.0" lat="5.3"/>
+      <l c="kro" n="Krongo" lng="30.0" lat="10.5"/>
+      <l c="kuq" n="Kumyk" lng="47.3333333333" lat="43.0"/>
+      <l c="kwa" n="Kwaio" lng="161.0" lat="-8.95"/>
+      <l c="kat" n="Kâte" lng="147.75" lat="-6.5"/>
+      <l c="lau" n="Lau" lng="161.5" lat="-9.58333333333"/>
+      <l c="len" n="Lenakel" lng="169.25" lat="-19.45"/>
+      <l c="lez" n="Lezgian" lng="47.8333333333" lat="41.6666666667"/>
+      <l c="lit" n="Lithuanian" lng="24.0" lat="55.0"/>
+      <l c="lnw" n="Lonwolwol" lng="168.0" lat="-16.2166666667"/>
+      <l c="lui" n="Luiseño" lng="-117.166666667" lat="33.3333333333"/>
+      <l c="mab" n="Maba" lng="20.8333333333" lat="13.75"/>
+      <l c="mai" n="Maithili" lng="86.0" lat="26.0"/>
+      <l c="mym" n="Malayalam" lng="76.5" lat="10.0"/>
+      <l c="mnc" n="Manchu" lng="127.5" lat="49.5"/>
+      <l c="mgg" n="Mangghuer" lng="102.0" lat="36.0"/>
+      <l c="mwb" n="Manobo (Western Bukidnon)" lng="124.75" lat="7.66666666667"/>
+      <l c="mao" n="Maori" lng="176.0" lat="-40.0"/>
+      <l c="mhi" n="Marathi" lng="76.0" lat="19.0"/>
+      <l c="msh" n="Marshallese" lng="171.05" lat="7.11666666667"/>
+      <l c="maz" n="Mazahua" lng="-99.9166666667" lat="19.4166666667"/>
+      <l c="mby" n="Mbay" lng="17.5" lat="8.25"/>
+      <l c="mer" n="Meryam Mir" lng="144.083333333" lat="-9.91666666667"/>
+      <l c="mid" n="Midob" lng="26.25" lat="15.0833333333"/>
+      <l c="mij" n="Miju" lng="96.0" lat="29.0"/>
+      <l c="mtp" n="Mixe (Totontepec)" lng="-96.0" lat="17.25"/>
+      <l c="mxu" n="Mixtec (Chayuco)" lng="-97.8333333333" lat="16.4166666667"/>
+      <l c="mxg" n="Mixtec (San Miguel el Grande)" lng="-97.5666666667" lat="17.05"/>
+      <l c="moj" n="Mojave" lng="-114.583333333" lat="34.6666666667"/>
+      <l c="mok" n="Mokilese" lng="159.75" lat="6.66666666667"/>
+      <l c="mop" n="Mopan" lng="-88.6666666667" lat="16.5833333333"/>
+      <l c="mos" n="Mosetén" lng="-67.8333333333" lat="-14.75"/>
+      <l c="mum" n="Mumuye" lng="11.6666666667" lat="9.0"/>
+      <l c="mse" n="Munsee" lng="-74.6666666667" lat="41.5"/>
+      <l c="mup" n="Mupun" lng="8.83333333333" lat="9.5"/>
+      <l c="muy" n="Muyuw" lng="152.75" lat="-9.08333333333"/>
+      <l c="npa" n="Nahuatl (Pajapan)" lng="-94.75" lat="18.25"/>
+      <l c="nsz" n="Nahuatl (Sierra de Zacapoaxtla)" lng="-97.3333333333" lat="19.5833333333"/>
+      <l c="nht" n="Nahuatl (Tetelcingo)" lng="-99.0" lat="19.6666666667"/>
+      <l c="nnm" n="Nanumea" lng="176.116666667" lat="-5.66666666667"/>
+      <l c="nas" n="Nasioi" lng="155.583333333" lat="-6.33333333333"/>
+      <l c="ngz" n="Ngizim" lng="10.9166666667" lat="12.0833333333"/>
+      <l c="niu" n="Niuean" lng="-170.116666667" lat="-19.05"/>
+      <l c="nog" n="Noghay" lng="46.0" lat="44.0"/>
+      <l c="nom" n="Nomatsiguenga" lng="-74.5" lat="-11.6666666667"/>
+      <l c="nbd" n="Nubian (Dongolese)" lng="30.75" lat="18.25"/>
+      <l c="nkr" n="Nukuoro" lng="154.916666667" lat="3.83333333333"/>
+      <l c="nym" n="Nyamwezi" lng="33.0" lat="-5.0"/>
+      <l c="ood" n="O&amp;#39;odham" lng="-112.0" lat="32.0"/>
+      <l c="obg" n="Ogbronuagum" lng="6.86666666667" lat="4.75"/>
+      <l c="oka" n="Okanagan" lng="-118.5" lat="49.5"/>
+      <l c="olu" n="Olutec" lng="-95.0" lat="17.95"/>
+      <l c="ore" n="Orejón" lng="-72.5" lat="-2.83333333333"/>
+      <l c="oko" n="Oriya (Kotia)" lng="83.0" lat="18.3333333333"/>
+      <l c="osm" n="Otomí (Santiago Mexquititlan)" lng="-100.083333333" lat="20.0833333333"/>
+      <l c="pac" n="Pacoh" lng="107.083333333" lat="16.4166666667"/>
+      <l c="pal" n="Palauan" lng="134.583333333" lat="7.5"/>
+      <l c="per" n="Pero" lng="11.0" lat="9.58333333333"/>
+      <l c="prt" n="Piratapuyo" lng="-69.5" lat="0.333333333333"/>
+      <l c="poh" n="Pohnpeian" lng="158.25" lat="6.88333333333"/>
+      <l c="pul" n="Puluwat" lng="149.333333333" lat="7.33333333333"/>
+      <l c="pur" n="Purépecha" lng="-101.666666667" lat="19.5"/>
+      <l c="pae" n="Páez" lng="-76.0" lat="2.66666666667"/>
+      <l c="qch" n="Quiché" lng="-91.4166666667" lat="15.0"/>
+      <l c="qui" n="Quileute" lng="-124.25" lat="47.9166666667"/>
+      <l c="rad" n="Rade" lng="108.5" lat="13.0"/>
+      <l c="ram" n="Rama" lng="-83.75" lat="11.75"/>
+      <l c="rng" n="Rengao" lng="107.833333333" lat="14.5833333333"/>
+      <l c="rnn" n="Rennellese" lng="160.25" lat="-11.6166666667"/>
+      <l c="rgn" n="Roglai (Northern)" lng="108.833333333" lat="12.1666666667"/>
+      <l c="rus" n="Russian" lng="38.0" lat="56.0"/>
+      <l c="sno" n="Saami (Northern)" lng="24.0" lat="69.0"/>
+      <l c="smt" n="Sahaptin (Umatilla)" lng="-118.5" lat="45.6666666667"/>
+      <l c="sam" n="Samoan" lng="-171.833333333" lat="-13.9166666667"/>
+      <l c="stl" n="Santali" lng="87.0" lat="24.5"/>
+      <l c="say" n="Sayula Popoluca" lng="-95.0" lat="17.8333333333"/>
+      <l c="sed" n="Sedang" lng="108.0" lat="14.8333333333"/>
+      <l c="smj" n="Semai" lng="101.666666667" lat="4.33333333333"/>
+      <l c="scr" n="Serbian-Croatian" lng="19.0" lat="44.0"/>
+      <l c="ser" n="Seri" lng="-112.0" lat="29.0"/>
+      <l c="shn" n="Shona" lng="31.0" lat="-18.0"/>
+      <l c="shu" n="Shuswap" lng="-120.0" lat="52.0"/>
+      <l c="snh" n="Sinhala" lng="80.5" lat="7.0"/>
+      <l c="sin" n="Siona" lng="-76.25" lat="0.333333333333"/>
+      <l c="svk" n="Slovak" lng="20.0" lat="49.0"/>
+      <l c="sol" n="Solon" lng="120.0" lat="48.0"/>
+      <l c="son" n="Sonsorol-Tobi" lng="132.25" lat="5.33333333333"/>
+      <l c="squ" n="Squamish" lng="-123.166666667" lat="49.6666666667"/>
+      <l c="sus" n="Susu" lng="-13.0" lat="10.0"/>
+      <l c="swa" n="Swahili" lng="39.0" lat="-6.5"/>
+      <l c="tah" n="Tahitian" lng="-149.583333333" lat="-17.6666666667"/>
+      <l c="tml" n="Tamil" lng="78.5" lat="11.0"/>
+      <l c="tnj" n="Tanaina" lng="-150.0" lat="62.0"/>
+      <l c="tga" n="Tangga" lng="153.2" lat="-3.46666666667"/>
+      <l c="tce" n="Tarahumara (Central)" lng="-107.5" lat="27.5"/>
+      <l c="tvo" n="Tatar" lng="49.5" lat="56.0"/>
+      <l c="tib" n="Tibetan (Standard Spoken)" lng="91.0" lat="30.0"/>
+      <l c="tbe" n="Tigré (Beni Amer)" lng="38.0" lat="15.5"/>
+      <l c="tlp" n="Tlapanec" lng="-99.0" lat="17.0833333333"/>
+      <l c="toa" n="Toaripi" lng="146.25" lat="-8.33333333333"/>
+      <l c="toj" n="Tojolabal" lng="-91.5" lat="16.3333333333"/>
+      <l c="tpi" n="Tok Pisin" lng="147.166666667" lat="-9.5"/>
+      <l c="tsf" n="Tsafiki" lng="-79.3333333333" lat="-1.0"/>
+      <l c="tua" n="Tuamotuan" lng="-144.0" lat="-17.0"/>
+      <l c="tuc" n="Tucano" lng="-69.1666666667" lat="0.5"/>
+      <l c="tna" n="Turkana" lng="35.5" lat="3.0"/>
+      <l c="tkm" n="Turkmen" lng="58.0" lat="40.0"/>
+      <l c="tze" n="Tzeltal" lng="-92.25" lat="16.8333333333"/>
+      <l c="tzt" n="Tzeltal (Tenejapa)" lng="-92.3333333333" lat="16.6666666667"/>
+      <l c="tzo" n="Tzotzil" lng="-92.6666666667" lat="16.5"/>
+      <l c="udh" n="Udihe" lng="136.25" lat="47.6666666667"/>
+      <l c="ukr" n="Ukrainian" lng="33.0" lat="49.0"/>
+      <l c="uzb" n="Uzbek" lng="66.0" lat="39.0"/>
+      <l c="ved" n="Vedda" lng="81.0" lat="7.0"/>
+      <l c="wol" n="Woleaian" lng="143.833333333" lat="7.33333333333"/>
+      <l c="ygr" n="Yagaria" lng="145.416666667" lat="-6.33333333333"/>
+      <l c="yak" n="Yaka" lng="17.5" lat="-7.0"/>
+      <l c="yap" n="Yapese" lng="138.166666667" lat="9.58333333333"/>
+      <l c="yar" n="Yareba" lng="148.5" lat="-9.5"/>
+      <l c="yav" n="Yavapai" lng="-113.333333333" lat="34.0"/>
+      <l c="yct" n="Yucatec" lng="-89.0" lat="20.0"/>
+      <l c="ykp" n="Yukpa" lng="-72.75" lat="10.1666666667"/>
+      <l c="ylb" n="Yulparija" lng="124.0" lat="-21.0"/>
+      <l c="zai" n="Zapotec (Isthmus)" lng="-95.0" lat="16.416667"/>
+      <l c="zaj" n="Zapotec (Juárez)" lng="-96.5833333333" lat="17.5"/>
+      <l c="zam" n="Zapotec (Mixtepec)" lng="-96.3333333333" lat="16.3333333333"/>
+      <l c="zzo" n="Zapotec (Zoogocho)" lng="-96.25" lat="17.25"/>
+      <l c="zfl" n="Zoque (Francisco León)" lng="-93.25" lat="17.3333333333"/>
+      <l c="zun" n="Zuni" lng="-108.833333333" lat="35.0833333333"/>
+  </v>
+    <v numeric="2" description="Different" icon_id="cdd0000" icon_url="https://wals.info/clld-static/icons/cdd0000.png" zindex="0">
+      <l c="abw" n="Abenaki (Western)" lng="-72.25" lat="44.0"/>
+      <l c="abi" n="Abipón" lng="-61.0" lat="-29.0"/>
+      <l c="abk" n="Abkhaz" lng="41.0" lat="43.0833333333"/>
+      <l c="acg" n="Achagua" lng="-72.25" lat="4.41666666667"/>
+      <l c="acu" n="Achuar" lng="-76.0" lat="-2.66667"/>
+      <l c="acm" n="Achumawi" lng="-121.0" lat="41.5"/>
+      <l c="afr" n="Afrikaans" lng="22.0" lat="-31.0"/>
+      <l c="agr" n="Aguaruna" lng="-78.0" lat="-5.0"/>
+      <l c="aht" n="Ahtna" lng="-145.0" lat="62.0"/>
+      <l c="abm" n="Alabama" lng="-87.4166666667" lat="32.3333333333"/>
+      <l c="ale" n="Aleut" lng="-166.0" lat="54.0"/>
+      <l c="alg" n="Algonquin" lng="-77.0" lat="46.0"/>
+      <l c="atq" n="Alutiiq" lng="-157.0" lat="57.0"/>
+      <l c="aly" n="Alyawarra" lng="135.0" lat="-22.5"/>
+      <l c="amc" n="Amahuaca" lng="-72.5" lat="-10.5"/>
+      <l c="amk" n="Amarakaeri" lng="-70.5" lat="-12.5"/>
+      <l c="amu" n="Amuesha" lng="-75.4166666667" lat="-10.5"/>
+      <l c="agt" n="Anguthimri" lng="141.833333333" lat="-12.3333333333"/>
+      <l c="apc" n="Apache (Chiricahua)" lng="-108.0" lat="33.25"/>
+      <l c="api" n="Apinayé" lng="-48.0" lat="-5.5"/>
+      <l c="akr" n="Arikara" lng="-100.5" lat="45.5"/>
+      <l c="amp" n="Arrernte (Mparntwe)" lng="136.0" lat="-24.0"/>
+      <l c="atk" n="Atakapa" lng="-93.5" lat="30.0"/>
+      <l c="ati" n="Atikamekw" lng="-74.0" lat="48.0"/>
+      <l c="ats" n="Atsugewi" lng="-121.0" lat="40.75"/>
+      <l c="awp" n="Awa Pit" lng="-78.25" lat="1.5"/>
+      <l c="ayo" n="Ayomán" lng="-69.0" lat="11.0"/>
+      <l c="bab" n="Babungo" lng="10.4166666667" lat="6.11666666667"/>
+      <l c="bpb" n="Bahnar" lng="108.333333333" lat="13.8333333333"/>
+      <l c="bnj" n="Bandjalang" lng="153.0" lat="-28.75"/>
+      <l c="bca" n="Bandjalang (Casino)" lng="153.0" lat="-28.9166666667"/>
+      <l c="bwa" n="Bandjalang (Waalubal)" lng="152.583333333" lat="-29.0833333333"/>
+      <l c="byu" n="Bandjalang (Yugumbir)" lng="153.0" lat="-27.9166666667"/>
+      <l c="bnv" n="Baniva" lng="-67.56" lat="5.26"/>
+      <l c="brs" n="Barasano" lng="-70.6666666667" lat="-0.166666666667"/>
+      <l c="bae" n="Baré" lng="-67.0" lat="1.0"/>
+      <l c="mti" n="Barí" lng="-73.0" lat="9.0"/>
+      <l c="bsq" n="Basque" lng="-3.0" lat="43.0"/>
+      <l c="bem" n="Bemba" lng="28.25" lat="-10.0"/>
+      <l c="beo" n="Beothuk" lng="-57.0" lat="48.0"/>
+      <l c="bkl" n="Bikol" lng="123.5" lat="13.3333333333"/>
+      <l c="blx" n="Biloxi" lng="-88.6666666667" lat="30.5"/>
+      <l c="bkd" n="Binukid" lng="124.833333333" lat="8.25"/>
+      <l c="bok" n="Boko" lng="3.5" lat="10.5"/>
+      <l c="bor" n="Bora" lng="-72.3333333333" lat="-2.16666666667"/>
+      <l c="bre" n="Breton" lng="-3.0" lat="48.0"/>
+      <l c="bnb" n="Bunuba" lng="125.75" lat="-17.75"/>
+      <l c="but" n="Buriat" lng="108.0" lat="52.0"/>
+      <l c="bur" n="Burushaski" lng="74.5" lat="36.5"/>
+      <l c="cac" n="Cacua" lng="-70.0" lat="1.08333333333"/>
+      <l c="cax" n="Campa (Axininca)" lng="-74.0" lat="-12.0"/>
+      <l c="cpa" n="Campa Pajonal Asheninca" lng="-74.25" lat="-10.6666666667"/>
+      <l c="cam" n="Camsá" lng="-77.0" lat="1.16666666667"/>
+      <l c="cnl" n="Canela" lng="-45.0" lat="-7.0"/>
+      <l c="cnt" n="Cantonese" lng="113.0" lat="23.0"/>
+      <l c="cap" n="Capanahua" lng="-74.0" lat="-7.0"/>
+      <l c="crp" n="Carapana" lng="-70.75" lat="0.833333333333"/>
+      <l c="crj" n="Carijona" lng="-73.0" lat="1.0"/>
+      <l c="crq" n="Carrier" lng="-123.5" lat="53.75"/>
+      <l c="cas" n="Cashibo" lng="-75.5" lat="-8.5"/>
+      <l c="csh" n="Cashinahua" lng="-71.8333333333" lat="-10.5"/>
+      <l c="ctl" n="Catalan" lng="2.0" lat="41.75"/>
+      <l c="cat" n="Catio" lng="-76.3333333333" lat="7.16666666667"/>
+      <l c="cav" n="Cavineña" lng="-66.5" lat="-13.3333333333"/>
+      <l c="ceb" n="Cebuano" lng="124.0" lat="10.0"/>
+      <l c="cai" n="Chai" lng="35.3333333333" lat="5.33333333333"/>
+      <l c="chy" n="Chayahuita" lng="-77.0" lat="-5.5"/>
+      <l c="cmh" n="Chemehuevi" lng="-115.166666667" lat="34.3333333333"/>
+      <l c="che" n="Cherokee" lng="-83.5" lat="35.5"/>
+      <l c="cec" n="Chicomuceltec" lng="-92.25" lat="15.5"/>
+      <l c="chi" n="Chimariko" lng="-123.0" lat="41.0"/>
+      <l c="cma" n="Chimila" lng="-74.0" lat="10.0"/>
+      <l c="cle" n="Chinantec (Lealao)" lng="-95.9166666667" lat="17.3333333333"/>
+      <l c="chp" n="Chipewyan" lng="-106.0" lat="59.0"/>
+      <l c="cpw" n="Chippewa (Red Lake and Pillager)" lng="-95.0" lat="48.0"/>
+      <l c="cqt" n="Chiquitano" lng="-60.0" lat="-17.5"/>
+      <l c="crg" n="Chiriguano" lng="-64.3333333333" lat="-23.6666666667"/>
+      <l c="cct" n="Choctaw" lng="-88.5" lat="32.25"/>
+      <l c="crt" n="Chorote" lng="-62.5" lat="-22.5"/>
+      <l c="cla" n="Clallam" lng="-123.75" lat="48.0833333333"/>
+      <l c="cog" n="Cogui" lng="-73.8333333333" lat="11.0"/>
+      <l c="clc" n="Colac" lng="143.5" lat="-38.3333333333"/>
+      <l c="cmn" n="Comanche" lng="-101.5" lat="33.5"/>
+      <l c="crn" n="Cornish" lng="-5.0" lat="50.3333333333"/>
+      <l c="cre" n="Cree (Plains)" lng="-110.0" lat="54.0"/>
+      <l c="crk" n="Creek" lng="-85.0" lat="34.0"/>
+      <l c="cro" n="Crow" lng="-108.0" lat="47.0"/>
+      <l c="cub" n="Cubeo" lng="-70.5" lat="1.33333333333"/>
+      <l c="cui" n="Cuiba" lng="-70.0" lat="6.5"/>
+      <l c="ctc" n="Cuicatec" lng="-96.8333333333" lat="17.8333333333"/>
+      <l c="cut" n="Cuitlatec" lng="-101.0" lat="17.5"/>
+      <l c="cur" n="Curripaco" lng="-68.5" lat="2.5"/>
+      <l c="dak" n="Dakota" lng="-93.5" lat="45.0"/>
+      <l c="dsh" n="Danish" lng="10.0" lat="56.0"/>
+      <l c="dgx" n="Degexit&amp;#39;an" lng="-160.0" lat="62.0"/>
+      <l c="des" n="Desano" lng="-69.8333333333" lat="0.833333333333"/>
+      <l c="dda" n="Dhuwal (Dätiwuy)" lng="136.25" lat="-12.1666666667"/>
+      <l c="dig" n="Digaro" lng="96.0" lat="28.4166666667"/>
+      <l c="diy" n="Diyari" lng="139.0" lat="-28.0"/>
+      <l c="dja" n="Djabugay" lng="145.583333333" lat="-16.75"/>
+      <l c="djp" n="Djapu" lng="136.0" lat="-12.6666666667"/>
+      <l c="dji" n="Djingili" lng="134.0" lat="-17.75"/>
+      <l c="dre" n="Drehu" lng="167.25" lat="-21.0"/>
+      <l c="dut" n="Dutch" lng="6.0" lat="52.5"/>
+      <l c="emb" n="Emberá (Northern)" lng="-77.1666666667" lat="6.83333333333"/>
+      <l c="eng" n="English" lng="0.0" lat="52.0"/>
+      <l c="ese" n="Ese Ejja" lng="-66.0" lat="-11.0"/>
+      <l c="eve" n="Evenki" lng="125.0" lat="56.0"/>
+      <l c="eya" n="Eyak" lng="-145.0" lat="60.5"/>
+      <l c="fij" n="Fijian" lng="178.0" lat="-17.8333333333"/>
+      <l c="fin" n="Finnish" lng="25.0" lat="62.0"/>
+      <l c="fox" n="Fox" lng="-83.0" lat="43.0"/>
+      <l c="fre" n="French" lng="2.0" lat="48.0"/>
+      <l c="gae" n="Gaelic (Scots)" lng="-4.0" lat="57.0"/>
+      <l c="ger" n="German" lng="10.0" lat="52.0"/>
+      <l c="gid" n="Gidabal" lng="152.416666667" lat="-28.4166666667"/>
+      <l c="goa" n="Goajiro" lng="-72.0" lat="12.0"/>
+      <l c="goo" n="Gooniyandi" lng="126.333333333" lat="-18.3333333333"/>
+      <l c="grk" n="Greek (Modern)" lng="22.0" lat="39.0"/>
+      <l c="gre" n="Greenlandic (East)" lng="-40.0" lat="65.0"/>
+      <l c="ghb" n="Guahibo" lng="-69.0" lat="5.0"/>
+      <l c="gjj" n="Guajajara" lng="-46.0" lat="-5.0"/>
+      <l c="gmb" n="Guambiano" lng="-76.6666666667" lat="2.5"/>
+      <l c="gna" n="Guana" lng="-58.0" lat="-22.0"/>
+      <l c="gno" n="Guanano" lng="-69.5" lat="0.833333333333"/>
+      <l c="gua" n="Guaraní" lng="-56.0" lat="-26.0"/>
+      <l c="gto" n="Guató" lng="-58.0" lat="-17.0"/>
+      <l c="gyb" n="Guayabero" lng="-72.0" lat="2.83333333333"/>
+      <l c="gum" n="Gumbaynggir" lng="152.5" lat="-30.1666666667"/>
+      <l c="gny" n="Gunya" lng="146.5" lat="-26.5"/>
+      <l c="guu" n="Guugu Yimidhirr" lng="144.833333333" lat="-15.0"/>
+      <l c="hai" n="Haida" lng="-132.0" lat="53.0"/>
+      <l c="heb" n="Hebrew (Modern)" lng="34.8333333333" lat="31.5"/>
+      <l c="hid" n="Hidatsa" lng="-102.5" lat="47.0"/>
+      <l c="hil" n="Hiligaynon" lng="123.0" lat="10.25"/>
+      <l c="hmd" n="Hmong Daw" lng="105.0" lat="26.0"/>
+      <l c="hmb" n="Huambisa" lng="-78.0" lat="-4.0"/>
+      <l c="htc" n="Huastec" lng="-99.3333333333" lat="22.0833333333"/>
+      <l c="hve" n="Huave (San Mateo del Mar)" lng="-95.0" lat="16.2166666667"/>
+      <l c="hmi" n="Huitoto (Minica)" lng="-74.0" lat="-0.333333333333"/>
+      <l c="hmu" n="Huitoto (Muinane)" lng="-71.0" lat="-2.41666666667"/>
+      <l c="hum" n="Huitoto (Murui)" lng="-73.5" lat="-1.0"/>
+      <l c="hun" n="Hungarian" lng="20.0" lat="47.0"/>
+      <l c="hpd" n="Hup" lng="-69.25" lat="0.166666666667"/>
+      <l c="hup" n="Hupa" lng="-123.666666667" lat="41.0833333333"/>
+      <l c="ik" n="Ik" lng="34.1666666667" lat="3.75"/>
+      <l c="ill" n="Illinois" lng="-90.0" lat="40.0"/>
+      <l c="ind" n="Indonesian" lng="106.0" lat="0.0"/>
+      <l c="iql" n="Inuktitut (Quebec-Labrador)" lng="-73.0" lat="62.0"/>
+      <l c="iri" n="Irish" lng="-8.0" lat="53.0"/>
+      <l c="ita" n="Italian" lng="12.0" lat="43.0"/>
+      <l c="ixc" n="Ixcatec" lng="-97.1666666667" lat="17.8333333333"/>
+      <l c="inu" n="Iñupiaq" lng="-161.0" lat="67.0"/>
+      <l c="jiv" n="Jivaro" lng="-78.0" lat="-2.5"/>
+      <l c="juh" n="Ju|&amp;#39;hoan" lng="21.0" lat="-19.0"/>
+      <l c="kek" n="K&amp;#39;ekchí" lng="-89.8333333333" lat="16.0"/>
+      <l c="kng" n="Kaingang" lng="-52.0" lat="-26.0"/>
+      <l c="klz" n="Kalanga" lng="27.5" lat="-20.5"/>
+      <l c="kls" n="Kalispel" lng="-117.0" lat="48.0"/>
+      <l c="kgt" n="Kangiryuarmiut" lng="-133.75" lat="68.3333333333"/>
+      <l c="knd" n="Kannada" lng="76.0" lat="14.0"/>
+      <l c="krc" n="Karachay-Balkar" lng="42.0" lat="43.5"/>
+      <l c="jva" n="Karajá" lng="-50.3333333333" lat="-10.0"/>
+      <l c="kkw" n="Karankawa" lng="-97.0" lat="28.0"/>
+      <l c="kdg" n="Karipuna (Panoan)" lng="-65.0" lat="-10.0"/>
+      <l c="krk" n="Karok" lng="-123.0" lat="41.6666666667"/>
+      <l c="kas" n="Kashmiri" lng="76.0" lat="34.0"/>
+      <l c="ktu" n="Katu" lng="107.583333333" lat="15.8333333333"/>
+      <l c="kaq" n="Kaurna" lng="138.5" lat="-34.25"/>
+      <l c="kws" n="Kawaiisu" lng="-117.5" lat="36.0"/>
+      <l c="ksa" n="Keresan (Santa Ana)" lng="-106.666666667" lat="35.4166666667"/>
+      <l c="kew" n="Kewa" lng="143.833333333" lat="-6.5"/>
+      <l c="kic" n="Kickapoo" lng="-84.0" lat="42.25"/>
+      <l c="kgz" n="Kirghiz" lng="75.0" lat="42.0"/>
+      <l c="klm" n="Klamath" lng="-121.5" lat="42.5"/>
+      <l c="koa" n="Koasati" lng="-85.1666666667" lat="34.8333333333"/>
+      <l c="kor" n="Korean" lng="128.0" lat="37.5"/>
+      <l c="kyn" n="Koyukon" lng="-155.0" lat="65.0"/>
+      <l c="knc" n="Kugu Nganhcara" lng="142.0" lat="-14.4166666667"/>
+      <l c="kun" n="Kuna" lng="-77.3333333333" lat="8.0"/>
+      <l c="kth" n="Kutchin" lng="-146.0" lat="67.0"/>
+      <l c="kut" n="Kutenai" lng="-116.0" lat="49.5"/>
+      <l c="kxo" n="Kxoe" lng="22.5" lat="-17.5"/>
+      <l c="lao" n="Lao" lng="103.0" lat="18.0"/>
+      <l c="ara" n="Lokono" lng="-55.1666666667" lat="5.5"/>
+      <l c="luo" n="Luo" lng="34.75" lat="-0.5"/>
+      <l c="lus" n="Lushootseed" lng="-122.0" lat="48.0"/>
+      <l c="mca" n="Maca" lng="-57.5" lat="-25.0"/>
+      <l c="mcg" n="Macaguán" lng="-71.3333333333" lat="6.5"/>
+      <l c="mch" n="Machiguenga" lng="-72.6666666667" lat="-12.0"/>
+      <l c="mcn" n="Macuna" lng="-70.1666666667" lat="-0.333333333333"/>
+      <l c="mdm" n="Madimadi" lng="143.5" lat="-34.5"/>
+      <l c="mhc" n="Mahican" lng="-73.5" lat="42.6666666667"/>
+      <l c="mne" n="Maidu (Northeast)" lng="-120.666666667" lat="40.0"/>
+      <l c="mal" n="Malagasy" lng="47.0" lat="-20.0"/>
+      <l c="mnd" n="Mandarin" lng="110.0" lat="34.0"/>
+      <l c="myi" n="Mangarrayi" lng="133.5" lat="-14.6666666667"/>
+      <l c="mpy" n="Mapoyo" lng="-67.0" lat="6.0"/>
+      <l c="map" n="Mapudungun" lng="-72.0" lat="-38.0"/>
+      <l c="mku" n="Maranungku" lng="130.0" lat="-13.6666666667"/>
+      <l c="mny" n="Margany" lng="144.5" lat="-27.0"/>
+      <l c="mrt" n="Martuthunira" lng="116.5" lat="-20.8333333333"/>
+      <l c="mtt" n="Massachusett" lng="-71.0" lat="42.5"/>
+      <l c="myr" n="Matsés" lng="-73.25" lat="-5.41666666667"/>
+      <l c="sum" n="Mayangna" lng="-84.5" lat="13.0"/>
+      <l c="myo" n="Mayo" lng="-108.0" lat="26.0"/>
+      <l c="mzc" n="Mazatec (Chiquihuitlán)" lng="-96.9166666667" lat="17.75"/>
+      <l c="mbb" n="Mbabaram" lng="145.0" lat="-17.1666666667"/>
+      <l c="mic" n="Micmac" lng="-63.0" lat="45.0"/>
+      <l c="mis" n="Miskito" lng="-83.6666666667" lat="14.0"/>
+      <l c="mkb" n="Miwok (Bodega)" lng="-123.0" lat="38.3333333333"/>
+      <l c="mcs" n="Miwok (Central Sierra)" lng="-120.333333333" lat="38.0"/>
+      <l c="mwl" n="Miwok (Lake)" lng="-122.666666667" lat="38.9166666667"/>
+      <l c="mwn" n="Miwok (Northern Sierra)" lng="-120.666666667" lat="38.3333333333"/>
+      <l c="mwp" n="Miwok (Plains)" lng="-121.0" lat="38.0"/>
+      <l c="mss" n="Miwok (Southern Sierra)" lng="-120.0" lat="37.5"/>
+      <l c="mco" n="Mixe (Coatlán)" lng="-95.6666666667" lat="16.9166666667"/>
+      <l c="mjc" n="Mixtec (San Juan Colorado)" lng="-98.0" lat="16.5"/>
+      <l c="miz" n="Mizo" lng="92.8333333333" lat="23.1666666667"/>
+      <l c="moc" n="Moca" lng="35.5" lat="7.58333333333"/>
+      <l c="mcv" n="Mocoví" lng="-60.5" lat="-28.0"/>
+      <l c="mog" n="Moghol" lng="62.0" lat="35.0"/>
+      <l c="moh" n="Mohawk" lng="-74.25" lat="43.5"/>
+      <l c="mtg" n="Montagnais" lng="-65.0" lat="52.0"/>
+      <l c="mov" n="Movima" lng="-65.6666666667" lat="-13.8333333333"/>
+      <l c="mui" n="Muinane" lng="-72.5" lat="-1.0"/>
+      <l c="muu" n="Mundurukú" lng="-58.0" lat="-7.0"/>
+      <l c="mrl" n="Murle" lng="33.5" lat="6.5"/>
+      <l c="mpa" n="Murrinh-Patha" lng="129.666666667" lat="-14.6666666667"/>
+      <l c="mut" n="Mutsun" lng="-121.5" lat="36.8333333333"/>
+      <l c="nhu" n="Nahuatl (Huauchinango)" lng="-98.0833333333" lat="20.1666666667"/>
+      <l c="nhx" n="Nahuatl (Xalitla)" lng="-99.5" lat="18.0"/>
+      <l c="nnt" n="Nanticoke" lng="-76.25" lat="38.0"/>
+      <l c="nsk" n="Naskapi" lng="-70.0" lat="56.0"/>
+      <l c="nat" n="Natchez" lng="-91.3333333333" lat="31.75"/>
+      <l c="nav" n="Navajo" lng="-109.38" lat="36.33"/>
+      <l c="ndj" n="Ndjébbana" lng="134.116666667" lat="-12.1666666667"/>
+      <l c="nne" n="Nengone" lng="168.0" lat="-21.5"/>
+      <l c="nep" n="Nepali" lng="85.0" lat="28.0"/>
+      <l c="nez" n="Nez Perce" lng="-116.0" lat="46.0"/>
+      <l c="ntj" n="Ngaanyatjarra" lng="126.5" lat="-26.0"/>
+      <l c="ngj" n="Ngadjumaja" lng="123.833333333" lat="-32.3333333333"/>
+      <l c="ngn" n="Ngandi" lng="135.0" lat="-13.8333333333"/>
+      <l c="nlu" n="Ngarluma" lng="117.5" lat="-20.8333333333"/>
+      <l c="ngw" n="Ngawun" lng="141.5" lat="-19.0"/>
+      <l c="ngi" n="Ngiyambaa" lng="145.5" lat="-31.75"/>
+      <l c="nbr" n="Ngäbere" lng="-82.0" lat="8.66666666667"/>
+      <l c="nro" n="Nharo" lng="20.5" lat="-22.3333333333"/>
+      <l c="nsn" n="Nisenan" lng="-121.0" lat="39.0"/>
+      <l c="chu" n="Nivacle" lng="-60.5" lat="-23.5"/>
+      <l c="nko" n="Nkore-Kiga" lng="29.8333333333" lat="-0.916666666667"/>
+      <l c="nor" n="Norwegian" lng="8.0" lat="61.0"/>
+      <l c="nuk" n="Nukak" lng="-71.5" lat="2.5"/>
+      <l c="nun" n="Nung (in Vietnam)" lng="106.416666667" lat="21.9166666667"/>
+      <l c="nug" n="Nunggubuyu" lng="135.666666667" lat="-13.75"/>
+      <l c="nuu" n="Nuuchahnulth" lng="-126.666666667" lat="49.6666666667"/>
+      <l c="nya" n="Nyawaygi" lng="146.166666667" lat="-19.0"/>
+      <l c="nju" n="Nyungar" lng="122.0" lat="-33.75"/>
+      <l c="oca" n="Ocaina" lng="-71.75" lat="-2.75"/>
+      <l c="oji" n="Ojibwa (Eastern)" lng="-80.0" lat="46.0"/>
+      <l c="ojm" n="Ojibwe (Minnesota)" lng="-92.5" lat="47.6666666667"/>
+      <l c="oma" n="Omagua" lng="-73.5" lat="-4.0"/>
+      <l c="ond" n="Oneida" lng="-75.6666666667" lat="43.0"/>
+      <l c="onn" n="Onondaga" lng="-76.1666666667" lat="42.75"/>
+      <l c="owc" n="Oromo (West-Central)" lng="37.0" lat="9.0"/>
+      <l c="osa" n="Osage" lng="-94.0" lat="37.0"/>
+      <l c="pkn" n="Paakantyi" lng="142.5" lat="-32.5"/>
+      <l c="pno" n="Paiute (Northern)" lng="-118.0" lat="42.0"/>
+      <l c="pnn" n="Pangasinan" lng="120.333333333" lat="15.9166666667"/>
+      <l c="pan" n="Panjabi" lng="74.0" lat="31.0"/>
+      <l c="pny" n="Panyjima" lng="118.416666667" lat="-22.8333333333"/>
+      <l c="psm" n="Passamaquoddy-Maliseet" lng="-67.0" lat="45.0"/>
+      <l c="pem" n="Pemon" lng="-62.0" lat="5.33333333333"/>
+      <l c="ppc" n="Piapoco" lng="-69.5" lat="4.0"/>
+      <l c="pia" n="Piaroa" lng="-67.0" lat="5.0"/>
+      <l c="pin" n="Pintupi" lng="129.0" lat="-23.0"/>
+      <l c="pip" n="Pipil" lng="-89.5833333333" lat="13.8333333333"/>
+      <l c="pir" n="Piro" lng="-73.5" lat="-11.0"/>
+      <l c="pit" n="Pitjantjatjara" lng="130.0" lat="-26.0"/>
+      <l c="ppi" n="Pitta Pitta" lng="140.0" lat="-22.8333333333"/>
+      <l c="pla" n="Playero" lng="-71.0" lat="7.0"/>
+      <l c="pol" n="Polish" lng="20.0" lat="52.0"/>
+      <l c="pme" n="Pomo (Eastern)" lng="-122.666666667" lat="39.0"/>
+      <l c="psj" n="Popoloca (San Juan Atzingo)" lng="-96.4166666667" lat="18.1666666667"/>
+      <l c="psv" n="Popoloca (San Vicente Coyotepec)" lng="-97.8333333333" lat="18.25"/>
+      <l c="zqs" n="Popoluca (Sierra)" lng="-95.1666666667" lat="18.3333333333"/>
+      <l c="pcm" n="Poqomam" lng="-90.5" lat="14.6666666667"/>
+      <l c="por" n="Portuguese" lng="-8.0" lat="39.0"/>
+      <l c="pow" n="Powhatan" lng="-76.5" lat="37.3333333333"/>
+      <l c="pui" n="Puinave" lng="-68.0" lat="4.0"/>
+      <l c="qaw" n="Qawasqar" lng="-75.0" lat="-49.0"/>
+      <l c="qan" n="Quechua (Ancash)" lng="-77.5" lat="-8.5"/>
+      <l c="qca" n="Quechua (Cajamarca)" lng="-78.5" lat="-7.0"/>
+      <l c="qec" n="Quechua (Ecuadorean)" lng="-79.0" lat="-1.0"/>
+      <l c="rap" n="Rapanui" lng="-109.366666667" lat="-27.1166666667"/>
+      <l c="res" n="Resígaro" lng="-71.5" lat="-2.41666666667"/>
+      <l c="ret" n="Retuarã" lng="-70.6666666667" lat="-0.5"/>
+      <l c="rom" n="Romanian" lng="25.0" lat="46.0"/>
+      <l c="sal" n="Salinan" lng="-121.0" lat="36.0"/>
+      <l c="sss" n="Salish (Samish Straits)" lng="-122.583333333" lat="48.5833333333"/>
+      <l c="sec" n="Secoya" lng="-76.0" lat="-0.333333333333"/>
+      <l c="sel" n="Selknam" lng="-70.0" lat="-53.0"/>
+      <l c="snc" n="Seneca" lng="-77.5" lat="42.5"/>
+      <l c="shs" n="Shasta" lng="-122.666666667" lat="41.8333333333"/>
+      <l c="shw" n="Shawnee" lng="-83.0" lat="40.0"/>
+      <l c="shl" n="Shilluk" lng="31.75" lat="9.66666666667"/>
+      <l c="shk" n="Shipibo-Konibo" lng="-75.0" lat="-7.5"/>
+      <l c="sho" n="Shoshone" lng="-114.0" lat="41.0"/>
+      <l c="sri" n="Siriano" lng="-70.1666666667" lat="0.75"/>
+      <l c="sla" n="Slave" lng="-125.0" lat="67.0"/>
+      <l c="slv" n="Slavey" lng="-120.0" lat="60.0"/>
+      <l c="sea" n="Southeast Ambrym" lng="168.216666667" lat="-16.3"/>
+      <l c="spa" n="Spanish" lng="-4.0" lat="40.0"/>
+      <l c="spo" n="Spokane" lng="-117.75" lat="47.6666666667"/>
+      <l c="sva" n="Svan" lng="42.5" lat="43.0"/>
+      <l c="sba" n="Sáliba (in Colombia)" lng="-70.0" lat="6.0"/>
+      <l c="tac" n="Tacana" lng="-68.0" lat="-13.5"/>
+      <l c="tag" n="Tagalog" lng="121.0" lat="15.0"/>
+      <l c="tnl" n="Tanana (Lower)" lng="-150.0" lat="65.0"/>
+      <l c="tpt" n="Tapieté" lng="-61.6666666667" lat="-19.75"/>
+      <l c="tar" n="Tariana" lng="-69.1666666667" lat="1.0"/>
+      <l c="toy" n="Tasmanian (Oyster Bay to Pitwater)" lng="147.75" lat="-42.5"/>
+      <l c="tty" n="Tatuyo" lng="-70.5" lat="0.416666666667"/>
+      <l c="tsg" n="Tausug" lng="121.0" lat="6.0"/>
+      <l c="teh" n="Tehuelche" lng="-68.0" lat="-48.0"/>
+      <l c="tlf" n="Telefol" lng="141.75" lat="-5.0"/>
+      <l c="trb" n="Teribe" lng="-82.6666666667" lat="9.33333333333"/>
+      <l c="tsj" n="Tewa (San Juan Pueblo)" lng="-106.083333333" lat="36.0833333333"/>
+      <l c="tha" n="Thai" lng="101.0" lat="16.0"/>
+      <l c="tho" n="Thompson" lng="-121.75" lat="49.75"/>
+      <l c="tic" n="Ticuna" lng="-70.5" lat="-4.0"/>
+      <l c="twn" n="Tiwa (Northern)" lng="-105.5" lat="36.5"/>
+      <l c="tiw" n="Tiwi" lng="131.0" lat="-11.5"/>
+      <l c="tob" n="Toba" lng="-59.0" lat="-26.5"/>
+      <l c="tol" n="Tol" lng="-87.0" lat="14.6666666667"/>
+      <l c="tpa" n="Totonac (Papantla)" lng="-97.3333333333" lat="20.3333333333"/>
+      <l c="tos" n="Totonac (Sierra)" lng="-97.4166666667" lat="19.9166666667"/>
+      <l c="txj" n="Totonac (Xicotepec de Juárez)" lng="-97.8333333333" lat="20.4166666667"/>
+      <l c="trc" n="Trique (Chicahuaxtla)" lng="-97.8333333333" lat="17.1666666667"/>
+      <l c="tsi" n="Tsimshian (Coast)" lng="-129.0" lat="52.5"/>
+      <l c="tsw" n="Tswana" lng="26.0" lat="-24.0"/>
+      <l c="tub" n="Tubar" lng="-108.0" lat="27.0"/>
+      <l c="tnb" n="Tunebo" lng="-72.25" lat="6.75"/>
+      <l c="tun" n="Tunica" lng="-91.0" lat="32.6666666667"/>
+      <l c="tup" n="Tupi" lng="-36.0" lat="-6.0"/>
+      <l c="tur" n="Turkish" lng="35.0" lat="39.0"/>
+      <l c="tus" n="Tuscarora" lng="-77.5" lat="36.0"/>
+      <l c="tut" n="Tutchone (Northern)" lng="-137.0" lat="63.0"/>
+      <l c="tuy" n="Tuyuca" lng="-70.0833333333" lat="0.5"/>
+      <l c="tsh" n="Tümpisa Shoshone" lng="-117.0" lat="37.0"/>
+      <l c="uhi" n="Uradhi" lng="142.416666667" lat="-11.9166666667"/>
+      <l c="urk" n="Urubú-Kaapor" lng="-46.5" lat="-2.33333333333"/>
+      <l c="ute" n="Ute" lng="-109.0" lat="39.0"/>
+      <l c="bno" n="Waimaha" lng="-70.25" lat="0.333333333333"/>
+      <l c="wam" n="Wambaya" lng="135.75" lat="-18.6666666667"/>
+      <l c="wap" n="Wappo" lng="-122.5" lat="38.5"/>
+      <l c="wra" n="Warao" lng="-61.6666666667" lat="9.33333333333"/>
+      <l c="wrd" n="Wardaman" lng="131.0" lat="-15.5"/>
+      <l c="wrl" n="Warlpiri" lng="132.333333333" lat="-20.0"/>
+      <l c="wrg" n="Warrgamay" lng="146.083333333" lat="-18.5833333333"/>
+      <l c="wth" n="Wathawurrung" lng="144.0" lat="-38.0"/>
+      <l c="wat" n="Watjarri" lng="117.5" lat="-26.0"/>
+      <l c="way" n="Wayampi" lng="-52.0" lat="1.0"/>
+      <l c="wel" n="Welsh" lng="-3.0" lat="52.0"/>
+      <l c="wem" n="Wembawemba" lng="144.0" lat="-35.3333333333"/>
+      <l c="wic" n="Wichita" lng="-97.3333333333" lat="33.3333333333"/>
+      <l c="wch" n="Wichí" lng="-62.5833333333" lat="-22.5"/>
+      <l c="wmu" n="Wik Munkan" lng="141.75" lat="-13.9166666667"/>
+      <l c="wnb" n="Winnebago" lng="-88.5" lat="43.5"/>
+      <l c="win" n="Wintu" lng="-122.5" lat="41.0"/>
+      <l c="wir" n="Wirangu" lng="134.0" lat="-32.0"/>
+      <l c="wiy" n="Wiyot" lng="-124.166666667" lat="40.8333333333"/>
+      <l c="wwr" n="Woiwurrung" lng="145.5" lat="-37.5"/>
+      <l c="xer" n="Xerénte" lng="-48.1666666667" lat="-10.0"/>
+      <l c="xok" n="Xokleng" lng="-50.0" lat="-24.5"/>
+      <l c="xar" n="Xârâcùù" lng="166.0" lat="-21.6666666667"/>
+      <l c="yah" n="Yahgan" lng="-68.0" lat="-55.0"/>
+      <l c="yan" n="Yana" lng="-122.0" lat="40.5"/>
+      <l c="yyg" n="Yaygir" lng="153.0" lat="-29.6666666667"/>
+      <l c="yir" n="Yir Yoront" lng="141.833333333" lat="-14.8333333333"/>
+      <l c="yyo" n="Yorta Yorta" lng="146.0" lat="-36.0"/>
+      <l c="ycn" n="Yucuna" lng="-71.0" lat="-0.75"/>
+      <l c="yki" n="Yuki" lng="-123.5" lat="39.6666666667"/>
+      <l c="yuk" n="Yukulta" lng="138.833333333" lat="-17.3333333333"/>
+      <l c="ypk" n="Yup&amp;#39;ik (Central)" lng="-160.0" lat="59.5"/>
+      <l c="yus" n="Yupik (Siberian)" lng="-173.0" lat="65.0"/>
+      <l c="yrt" n="Yuruti" lng="-70.4166666667" lat="1.0"/>
+      <l c="zap" n="Zapotec (Mitla)" lng="-96.25" lat="16.8"/>
+      <l c="zul" n="Zulu" lng="30.0" lat="-30.0"/>
+  </v>
+</feature>
