@@ -123,11 +123,16 @@ Learned:
 ---
 ---
 
+Dec 4
+
 Worked on:
- - trying to figure out what's possible, what's realistic
+- reading leaflet/folium documentation and looking into options of how to show the language families how I want to
+ - trying to figure out what's possible
+ - deciding what's realistic 
 
 Problems:
-- haven't changed much
+- haven't changed much in the actual code since last time I worked on it
+- I am realizing that the outcome I had wanted is too ambitious (if I want to stick to code I actually understand, and not copy paste large mysterious code chunks from chatbots)
 
 Resources:
 - uva ai chat 
