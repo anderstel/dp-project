@@ -1,0 +1,41 @@
+TO DO!
+
+RQ: Does a distinction between 'hand' and 'arm' relate to a distinction between 'finger' and 'hand'?
+(if it was available on WALS, I would love to see the relation between 'hand' and 'arm' distinctions and 'leg' vs 'foot' distinctions)
+
+DONE Find out how to get language family from glottolog
+
+    columns present in both WALS and glottolog: macroarea, longitude, latitude. keep all? compare between? just pick one and go with that?
+    - for now I will stick with the glottolog macroarea, longitude, latitude, and family. but that's arbitrary.
+
+DONE Find out how to visually connect languages of the same family?
+    options:
+    - X connecting lines for family items
+    - X shaded area including all points within a family
+    - TRY: color by family, shape by feature value?
+    - TRY: instead of color, boldness: the contrast between "identical" and "different" is still indicated by color, but when you hover over a family, that family switches from a contrast within cool tones (blue purple) to a contrast within red tones (red orange)
+
+DONE Find out how to change the colors on geopandas
+
+is it possible to make another layer with the families?
+- one layer contains all the individual points and their name + feature
+- one layer contains all the families:
+    - each family contains a group of all those points
+    - when not hovering, the style is invisible (or the same as the singular points)
+    - when hovering, the style of the group changes
+issue: what happens with labels?
+    - if possible, family tooltip & individual tooltip are both visible, but family tooltip maybe has a fixed location somewhere above
+
+
+Add subfamilies, maybe as a clickable menu on the side (user can choose family or subfamily, etc.) ... maybe use folium featuregroup subgroups
+
+Make the functions page consistent with the main page - don't have different versions of the same function floating around
+
+Data cleaning
+    - Change family so that instead of filling with whitespace, it fills with the language's own name, or subfamily. We don't want one family called '' that contains all isolates; that doesn't make sense
+    - Fix the fact that there is a family named "other"
+    - Clean up the column names / change the labels in the map so they're readable
+
+Find out how to generalize this to other wals features
+
+Make a contingency table
