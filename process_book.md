@@ -210,3 +210,54 @@ Date of entry:
 - many quick glances at stackoverflow pages
 - a handful of uva ai chat queries
 - the video from this page of the course https://sp.proglab.nl/wikipedia/scraping
+
+---
+---
+
+# Dec 7
+
+**Worked on:**
+- combination of data: troubleshooting
+- revisualizing the map
+- combining data on the map (did not succeed)
+- discussing progress at science park
+
+**Problems:**
+- something is wrong with how I'm putting the data together, and I'm having issues troubleshooting what it is (I have more rows than expected but don't know why)
+- I haven't yet found the best way to get the data from both variables onto the map, due to how geopandas explore() works
+- made some changes that turned out to be a dead end, so I had to undo the changes
+- it looks like I still have to change or add to my research question
+
+**Learned:**
+- 
+
+**Resources**
+- google searches
+- pandas documentation
+- geopandas documentation
+
+---
+---
+
+# Dec 8
+
+**Worked on:**
+- brainstorming new ways to visualize/explore the data (the map alone does not seem to suffice)
+- removing duplicates; cleaning data (sounds simple, but it was a long process involving many print statements and many tweaks)
+
+**Problems:**
+- took a lot of troubleshooting to find where things were going wrong
+- had to decide how to handle language varieties that share the same ISO code
+- even after a lot of hunting and searching, I need to decide if it's better to drop for the whole 
+
+**Learned:**
+- ISO-639-3 codes aren't perfectly unique to each language variety. Some (closely related) varieties share the same code, likely due to the fact that they aren't documented well and/or that it's disputed whether they are substantially different enough to be considered distinct languages.
+- looks like it should be fairly straightforward to use pandas.crosstab() to make bar plots
+- was reminded about the existence of pd.DataFrame.duplicated(), pd.DataFrame.drop_duplicates(), and the need for carefully checking that everything comes out as expected!
+
+**Resources:**
+- google searches
+- stack overflow
+- pandas documentation
+- https://www.geeksforgeeks.org/python/using-pandas-crosstab-to-create-a-bar-plot/
+- many many more pages I looked at briefly

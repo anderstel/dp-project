@@ -25,7 +25,7 @@ def read_glottolog_languages():
     '''
     Returns a df from all the languages from the languages.csv glottolog file
     '''
-    desired_columns = ['Latitude', 'Longitude', 'Family', 'ISO_codes']
+    desired_columns = ['Macroarea', 'Latitude', 'Longitude', 'Family', 'ISO_codes']
 
     # if language doesn't have a family, leave blank
     lang_df = pd.read_csv('languages.csv', usecols=desired_columns)
@@ -72,37 +72,62 @@ def wals_geo_df(feature_id):
 
     # maybe fix later: inefficient to store the name repeated in the whole column
     gdf[f'{title.lower().replace(" ", "_")}'] = gdf['value_name']
+
+    # would be a problem if using more than two variables!
+    # gdf['final_category'] = title + ': ' + gdf[f'{title.lower().replace(" ", "_")}']
     #print(gdf.info())
 
+    # cleaning
+    # NOTE: dropping the duplicates here results in the loss of valid language data, which will only become invalid
+    # once it is time to combine with the glottolog data. Would it be better to cut all the extra from the start, or keep these languages
+    # for the first table (contingency table) and only remove duplicates and iso-less languages later?
     extraneous_columns = ['id', 'value_numeric', 'value_name', 'icon', 'language']
-    gdf = gdf.drop(columns=extraneous_columns)
+    gdf = gdf.drop(columns=extraneous_columns).drop_duplicates(subset='iso_codes', keep=False)
+    gdf = gdf[gdf['iso_codes'] != '']
 
     return gdf
+
+def report_uniques(df):
+    '''
+    Helper function used for sniffing out issues. Takes a dataframe and prints how many unique values there are per column.
+    '''
+
+    print(f'Total rows: {len(df)}')
+
+    for column_name, column in df.items():
+        print(f'Unique "{column_name}" values: {column.nunique()}')
+
+    print()
 
 # get wals gdf of both features
 wals_gdf_1 = wals_geo_df(FEATURE1)
 wals_gdf_2 = wals_geo_df(FEATURE2)
 
-wals_gdf_combined = wals_gdf_1.merge(wals_gdf_2[['iso_codes', 'finger_and_hand']], on='iso_codes')
+wals_gdf_combined = wals_gdf_1.merge(wals_gdf_2[['iso_codes', 'finger_and_hand']], on='iso_codes', how='inner').dropna()
+
+# simple crosstab works for this df, but i need it to work for the final df so i can split by macroarea
+# I also need to preserve the four iso codes
+print(pd.crosstab(wals_gdf_combined['finger_and_hand'], wals_gdf_combined['hand_and_arm']))
 
 glotto_df = read_glottolog_languages()
 
-gdf = wals_gdf_combined.merge(glotto_df, on='iso_codes', how='left')
+gdf = wals_gdf_combined.merge(glotto_df, on='iso_codes', how='left').dropna()
 gdf['family'] = gdf['family'].fillna(gdf['name'])
-print(gdf.info())
 
 '''
-families_gdf = gdf.dissolve(by='Family', as_index=False).drop(columns=['id', 'value_numeric', 'value_name', 'icon', 'language', 'name', 'iso_codes'])
+families_gdf = gdf.dissolve(by='family', as_index=False).drop(columns=['name', 'iso_codes'])
 
 # creates the interactive map
 m = gdf.explore(
-    column='value_name',
+    column='hand_and_arm',
     categorical=True,
     tiles=None,
-    tooltip=['name', 'Family'],
+    tooltip=['name', 'family'],
+    tooltip_kwds={'aliases' : ['Language', 'Family']},
     marker_kwds={'radius' : 4},
-    legend_kwds={'caption' : feature_title}
-    cmap=colors.ListedColormap(['#B58BD0','#FFB000']),
+    #legend_kwds={'caption' : 'Vocabulary'},
+    style_kwds={'fillOpacity' : 1.0},
+    cmap=colors.ListedColormap(['#540d6e','#ee4266', '#ffd23f', '#3bceac']),
     name='Languages'
 )
 
@@ -110,16 +135,18 @@ m = gdf.explore(
 families_gdf.explore(
     m=m,
     tiles=None,
-    tooltip=False,
-    color='#303030',
-    marker_kwds={'radius' : 5},
+    tooltip=['family'],
+    tooltip_kwds={'aliases' : ['Family']},
+    marker_kwds={'radius' : 9},
     style_kwds={
         'fillOpacity' : 0,
-        'stroke' : False
+        'color' : '#545454',
+        'weight' : 1
     },
     highlight_kwds={
-        'stroke' : True,
-        'fillOpacity' : 0
+        'fillOpacity' : 0.5,
+        'color' : '#2b2b2b',
+        'fillColor' : '#2b2b2b'
     },
     name='Language families'
 )
@@ -134,5 +161,5 @@ folium.TileLayer(
 
 folium.LayerControl().add_to(m)
 
-m.save(f'wals_{FEATURE}.html')
+m.save(f'wals_map_2.html')
 '''

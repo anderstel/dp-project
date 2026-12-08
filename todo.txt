@@ -17,25 +17,27 @@ DONE Find out how to visually connect languages of the same family?
 
 DONE Find out how to change the colors on geopandas
 
-is it possible to make another layer with the families?
-- one layer contains all the individual points and their name + feature
-- one layer contains all the families:
-    - each family contains a group of all those points
-    - when not hovering, the style is invisible (or the same as the singular points)
-    - when hovering, the style of the group changes
-issue: what happens with labels?
-    - if possible, family tooltip & individual tooltip are both visible, but family tooltip maybe has a fixed location somewhere above
-
-
-Add subfamilies, maybe as a clickable menu on the side (user can choose family or subfamily, etc.) ... maybe use folium featuregroup subgroups
-
-Make the functions page consistent with the main page - don't have different versions of the same function floating around
-
 Data cleaning
     - Change family so that instead of filling with whitespace, it fills with the language's own name, or subfamily. We don't want one family called '' that contains all isolates; that doesn't make sense
     - Fix the fact that there is a family named "other"
     - Clean up the column names / change the labels in the map so they're readable
 
-Find out how to generalize this to other wals features
+ISSUES TO FIX:
+- Duplicate iso-codes have been removed by removing all languages with duplicate codes. Unfortunately this results in the loss of a handful of languages' data; potentially, four data points could be restored by keeping the first of each, but would require some arbitration on which to keep
+- MAYBE it would be better to merge wals dfs together by name (since it's the same on wals), then take the table, and only then remove duplicates for the macroarea and map plotting?
 
-Make a contingency table
+- not sure how to get all four variables out onto the map. Which is better:
+    a) take a different approach and map each variable on its own (ie, one gdf.explore() for variable 1, one gdf.explore() for variable 2, and one gdf.explore() for language family). ideally I'd find a way to color map it as well depending on how many total combinations there are
+    b) make the value of 'final_category' a list, then combine them together when merging the two dfs?
+
+- might need to undo the extra column i made called 'final_category'
+
+MAP:
+- reorder it so family map comes first, then the others will be on top by default.
+
+MACROAREA GRAPH:
+- find out how to make the bar graph per one feature, then the combined one
+
+OTHER WAYS TO EXPLORE DATA?
+
+MAKE ONE DOCUMENT WHERE IT CAN ALL BE ACCESSED
