@@ -1,0 +1,590 @@
+name,geometry,iso_codes,hand_and_arm,finger_and_hand
+Amharic,POINT (38 10),amh,Identical,Different
+Arabic (Moroccan),POINT (-6 34),ary,Identical,Different
+Apache (Jicarilla),POINT (256 36.5833333333),apj,Identical,Different
+Apache (Western),POINT (250 33.75),apw,Identical,Identical
+Arosi,POINT (161.333333333 -10.25),aia,Identical,Different
+Armenian (Western),POINT (43.5 38.5),hyw,Identical,Different
+'Are'are,POINT (161.166666667 -9.25),alu,Identical,Different
+Awa,POINT (145.75 -6.66666666667),awb,Identical,Different
+Aymara (Central),POINT (291 -17),ayr,Identical,Different
+Azerbaijani,POINT (48.5 40.5),"azb, azj",Identical,Different
+Bambara,POINT (-7.5 12.5),bam,Identical,Different
+Bagiro,POINT (20.5833333333 4.33333333333),fuu,Identical,Different
+Blackfoot,POINT (247.33333333299998 50),bla,Identical,Different
+Baale,POINT (34.5 6.5),koe,Identical,Different
+Belorussian,POINT (28 54),bel,Identical,Different
+Beng,POINT (-4.25 7.83333333333),nhb,Identical,Different
+Boruca,POINT (276.75 8.83333333333),brn,Identical,Different
+Bontok,POINT (120.916666667 17.0833333333),lbk,Identical,Different
+Cabécar,POINT (276.5833333333 9.75),cjp,Identical,Different
+Cahuilla,POINT (243.75 33.5),chl,Identical,Identical
+Cakchiquel,POINT (269 14.5),cak,Identical,Different
+Carib,POINT (304 5.5),car,Identical,Different
+Cayapa,POINT (281 0.666666666667),cbi,Identical,Different
+Chocho,POINT (262.5833333333 17.6666666667),coz,Identical,Different
+Chickasaw,POINT (272 34),cic,Identical,Different
+Cocopa,POINT (245 32.3333333333),coc,Identical,Identical
+Chamorro,POINT (144.75 13.45),cha,Identical,Different
+Chuj,POINT (268.4166666667 15.9166666667),cac,Identical,Different
+Chehalis (Upper),POINT (237 46.5833333333),cjh,Identical,Different
+Chontal (Highland),POINT (264.25 16.25),chd,Identical,Different
+Chrau,POINT (107.5 10.75),crw,Identical,Different
+Cham (Western),POINT (105.5 12),cja,Identical,Different
+Chumash (Ineseño),POINT (239.75 34.6666666667),inz,Identical,Different
+Comecrudo,POINT (261 25.8333333333),xcm,Identical,Identical
+Chontal Maya,POINT (267.4166666667 18.1666666667),chf,Identical,Different
+Cofán,POINT (282.8333333333 0.166666666667),con,Identical,Different
+Chol,POINT (267.5 17.75),ctu,Identical,Different
+Cora,POINT (255.16666666700002 22.1666666667),crn,Identical,Different
+Carolinian,POINT (145.75 15.2),cal,Identical,Different
+Chinantec (San Felipe Usila),POINT (263.5 17.9166666667),cuc,Identical,Different
+Diola-Kasa,POINT (-16.75 12.5),csk,Identical,Different
+Chatino (Tataltepec),POINT (262.4166666667 16.1666666667),cta,Identical,Different
+Catawba,POINT (279.5 35.5),chc,Identical,Different
+Chuukese,POINT (151.75 7.33333333333),chk,Identical,Different
+Cheyenne,POINT (265 47),chy,Identical,Different
+Czech,POINT (15 50),ces,Identical,Different
+Damana,POINT (286.5 11),mbp,Identical,Different
+Dumagat (Casiguran),POINT (122 16.3333333333),dgc,Identical,Different
+Diegueño (Mesa Grande),POINT (243.83333333299998 32.6666666667),dih,Identical,Identical
+Efik,POINT (8.5 4.91666666667),efi,Identical,Different
+Ekari,POINT (135.5 -3.83333333333),ekg,Identical,Different
+Enga,POINT (143.666666667 -5.5),enq,Identical,Different
+Eudeve,POINT (250.33333333299998 29.1666666667),,Identical,Identical
+Fore,POINT (145.5 -6.75),for,Identical,Different
+Futuna-Aniwa,POINT (170.216666667 -19.5333333333),fut,Identical,Different
+Gade,POINT (7.41666666667 8.66666666667),ged,Identical,Different
+Georgian,POINT (44 42),kat,Identical,Different
+Gitksan,POINT (232.25 55.3333333333),git,Identical,Different
+Gününa Küne,POINT (293 -41),pue,Identical,Different
+Gurma,POINT (1 12.25),gux,Identical,Different
+Gula (in Central African Republic),POINT (22.5 9.5),kcm,Identical,Different
+Hausa,POINT (7 12),hau,Identical,Different
+Hawaiian,POINT (204.5 19.5833333333),haw,Identical,Identical
+Hopi,POINT (250 36),hop,Identical,Different
+Huichol,POINT (256 22),hch,Identical,Different
+Ifugao (Batad),POINT (121.083333333 16.8333333333),ifb,Identical,Different
+Igbo,POINT (7.33333333333 6),ibo,Identical,Different
+Ika,POINT (286.25 10.6666666667),arh,Identical,Different
+Ilocano,POINT (121 16),ilo,Identical,Different
+Itawis,POINT (121.5 17.75),itv,Identical,Different
+Itzaj,POINT (270.1666666667 17),itz,Identical,Different
+Ixil,POINT (269 15.5),ixl,Identical,Different
+Jakaltek,POINT (268.3333333333 15.6666666667),jac,Identical,Different
+Jeh,POINT (107.833333333 15.1666666667),jeh,Identical,Different
+Jur Mödö,POINT (30 6),bex,Identical,Different
+Japanese,POINT (140 37),jpn,Identical,Different
+Kâte,POINT (147.75 -6.5),kmg,Identical,Different
+Kazakh,POINT (70 50),kaz,Identical,Different
+Kadazan,POINT (117.166666667 5.91666666667),kzj,Identical,Different
+Kanjobal (Eastern),POINT (268.3333333333 15.3333333333),kjb,Identical,Different
+Koromfe,POINT (-0.916666666667 14.25),kfz,Identical,Different
+Khalkha,POINT (105 47),khk,Identical,Different
+Khaling,POINT (86.6666666667 27.5),klr,Identical,Different
+Khakas,POINT (90 53),kjh,Identical,Different
+Kiowa,POINT (261 37),kio,Identical,Different
+Kisi,POINT (-10.1666666667 8.83333333333),kss,Identical,Different
+Koreguaje,POINT (284.5 1),coe,Identical,Different
+Kankanay,POINT (120.583333333 16.75),kne,Identical,Different
+Kiliwa,POINT (244.33333333299998 31.3333333333),klb,Identical,Different
+Kham,POINT (82.75 28.5),kjl,Identical,Different
+Kalmyk,POINT (83 44),xal,Identical,Different
+Kanuri,POINT (13 12),knc,Identical,Different
+Kongo,POINT (15 -5),kng,Identical,Different
+Kosraean,POINT (163 5.3),kos,Identical,Different
+Kapingamarangi,POINT (154.75 1.05),kpg,Identical,Different
+Krongo,POINT (30 10.5),kgo,Identical,Different
+Kituba,POINT (17.5 -5),ktu,Identical,Different
+Kumyk,POINT (47.3333333333 43),kum,Identical,Different
+Kwaio,POINT (161 -8.95),kwd,Identical,Different
+Kanjobal (Western),POINT (268.1666666667 15.8333333333),knj,Identical,Different
+Lau,POINT (161.5 -9.58333333333),llu,Identical,Different
+Lenakel,POINT (169.25 -19.45),tnl,Identical,Different
+Lezgian,POINT (47.8333333333 41.6666666667),lez,Identical,Different
+Lithuanian,POINT (24 55),lit,Identical,Different
+Lonwolwol,POINT (168 -16.2166666667),crc,Identical,Different
+Luiseño,POINT (242.83333333299998 33.3333333333),lui,Identical,Different
+Maba,POINT (20.8333333333 13.75),mde,Identical,Different
+Maithili,POINT (86 26),mai,Identical,Different
+Maori,POINT (176 -40),mri,Identical,Different
+Mazahua,POINT (260.0833333333 19.4166666667),maz,Identical,Different
+Mbay,POINT (17.5 8.25),myb,Identical,Different
+Meryam Mir,POINT (144.083333333 -9.91666666667),ulk,Identical,Different
+Mangghuer,POINT (102 36),mjg,Identical,Different
+Marathi,POINT (76 19),mar,Identical,Different
+Midob,POINT (26.25 15.0833333333),mei,Identical,Different
+Miju,POINT (96 29),mxj,Identical,Different
+Manchu,POINT (127.5 49.5),mnc,Identical,Different
+Mojave,POINT (245.41666666700002 34.6666666667),mov,Identical,Different
+Mokilese,POINT (159.75 6.66666666667),mkj,Identical,Different
+Mopan,POINT (271.3333333333 16.5833333333),mop,Identical,Different
+Mosetén,POINT (292.1666666667 -14.75),cas,Identical,Different
+Munsee,POINT (285.3333333333 41.5),umu,Identical,Different
+Marshallese,POINT (171.05 7.11666666667),mah,Identical,Different
+Mixe (Totontepec),POINT (264 17.25),mto,Identical,Different
+Mumuye,POINT (11.6666666667 9),mzm,Identical,Different
+Mupun,POINT (8.83333333333 9.5),sur,Identical,Different
+Muyuw,POINT (152.75 -9.08333333333),myw,Identical,Different
+Manobo (Western Bukidnon),POINT (124.75 7.66666666667),mbb,Identical,Different
+Mixtec (San Miguel el Grande),POINT (262.43333333329997 17.05),mig,Identical,Different
+Mixtec (Chayuco),POINT (262.1666666667 16.4166666667),mih,Identical,Different
+Malayalam,POINT (76.5 10),mal,Identical,Different
+Nasioi,POINT (155.583333333 -6.33333333333),nas,Identical,Different
+Nubian (Dongolese),POINT (30.75 18.25),dgl,Identical,Different
+Ngizim,POINT (10.9166666667 12.0833333333),ngi,Identical,Identical
+Nahuatl (Tetelcingo),POINT (261 19.6666666667),nhg,Identical,Different
+Niuean,POINT (189.883333333 -19.05),niu,Identical,Different
+Nukuoro,POINT (154.916666667 3.83333333333),nkr,Identical,Different
+Nanumea,POINT (176.116666667 -5.66666666667),tvl,Identical,Different
+Noghay,POINT (46 44),nog,Identical,Different
+Nomatsiguenga,POINT (285.5 -11.6666666667),not,Identical,Different
+Nahuatl (Pajapan),POINT (265.25 18.25),nhp,Identical,Different
+Nahuatl (Sierra de Zacapoaxtla),POINT (262.6666666667 19.5833333333),azz,Identical,Different
+Nyamwezi,POINT (33 -5),nym,Identical,Different
+Okanagan,POINT (241.5 49.5),oka,Identical,Different
+Oriya (Kotia),POINT (83 18.3333333333),ort,Identical,Different
+Olutec,POINT (265 17.95),plo,Identical,Different
+O'odham,POINT (248 32),ood,Identical,Different
+Orejón,POINT (287.5 -2.83333333333),ore,Identical,Different
+Otomí (Santiago Mexquititlan),POINT (259.916666667 20.0833333333),otq,Identical,Different
+Pacoh,POINT (107.083333333 16.4166666667),pac,Identical,Identical
+Páez,POINT (284 2.66666666667),pbb,Identical,Different
+Palauan,POINT (134.583333333 7.5),pau,Identical,Different
+Pero,POINT (11 9.58333333333),pip,Identical,Different
+Pohnpeian,POINT (158.25 6.88333333333),pon,Identical,Different
+Piratapuyo,POINT (290.5 0.333333333333),pir,Identical,Different
+Puluwat,POINT (149.333333333 7.33333333333),puw,Identical,Different
+Purépecha,POINT (258.333333333 19.5),tsz,Identical,Different
+Quiché,POINT (268.5833333333 15),quc,Identical,Different
+Quileute,POINT (235.75 47.9166666667),qui,Identical,Identical
+Rade,POINT (108.5 13),rad,Identical,Different
+Rama,POINT (276.25 11.75),rma,Identical,Different
+Roglai (Northern),POINT (108.833333333 12.1666666667),rog,Identical,Different
+Rengao,POINT (107.833333333 14.5833333333),ren,Identical,Different
+Rennellese,POINT (160.25 -11.6166666667),mnv,Identical,Different
+Russian,POINT (38 56),rus,Identical,Different
+Samoan,POINT (188.166666667 -13.9166666667),smo,Identical,Different
+Sayula Popoluca,POINT (265 17.8333333333),pos,Identical,Different
+Serbian-Croatian,POINT (19 44),hbs,Identical,Different
+Sedang,POINT (108 14.8333333333),sed,Identical,Different
+Seri,POINT (248 29),sei,Identical,Identical
+Shona,POINT (31 -18),sna,Identical,Different
+Shuswap,POINT (240 52),shs,Identical,Different
+Siona,POINT (283.75 0.333333333333),snn,Identical,Different
+Semai,POINT (101.666666667 4.33333333333),sea,Identical,Different
+Sahaptin (Umatilla),POINT (241.5 45.6666666667),uma,Identical,Different
+Sinhala,POINT (80.5 7),sin,Identical,Different
+Saami (Northern),POINT (24 69),sme,Identical,Different
+Solon,POINT (120 48),evn,Identical,Different
+Sonsorol-Tobi,POINT (132.25 5.33333333333),sov,Identical,Different
+Squamish,POINT (236.83333333299998 49.6666666667),squ,Identical,Different
+Santali,POINT (87 24.5),sat,Identical,Different
+Susu,POINT (-13 10),sus,Identical,Different
+Slovak,POINT (20 49),slk,Identical,Different
+Swahili,POINT (39 -6.5),swh,Identical,Different
+Tahitian,POINT (210.416666667 -17.6666666667),tah,Identical,Identical
+Tigré (Beni Amer),POINT (38 15.5),tig,Identical,Different
+Tarahumara (Central),POINT (252.5 27.5),tar,Identical,Different
+Tangga,POINT (153.2 -3.46666666667),hrc,Identical,Different
+Tibetan (Standard Spoken),POINT (91 30),bod,Identical,Different
+Turkmen,POINT (58 40),tuk,Identical,Different
+Tlapanec,POINT (261 17.0833333333),tcf,Identical,Different
+Tamil,POINT (78.5 11),tam,Identical,Different
+Turkana,POINT (35.5 3),tuv,Identical,Different
+Tanaina,POINT (210 62),tfn,Identical,Different
+Toaripi,POINT (146.25 -8.33333333333),tqo,Identical,Different
+Tojolabal,POINT (268.5 16.3333333333),toj,Identical,Different
+Tok Pisin,POINT (147.166666667 -9.5),tpi,Identical,Different
+Tsafiki,POINT (280.6666666667 -1),cof,Identical,Different
+Tuamotuan,POINT (216 -17),pmt,Identical,Identical
+Tucano,POINT (290.8333333333 0.5),tuo,Identical,Different
+Tatar,POINT (49.5 56),tat,Identical,Different
+Tzeltal,POINT (267.75 16.8333333333),tzh,Identical,Different
+Tzotzil,POINT (267.3333333333 16.5),tzo,Identical,Different
+Tzeltal (Tenejapa),POINT (267.6666666667 16.6666666667),tzh,Identical,Different
+Udihe,POINT (136.25 47.6666666667),ude,Identical,Different
+Ukrainian,POINT (33 49),ukr,Identical,Different
+Uzbek,POINT (66 39),"uzn, uzs",Identical,Different
+Vedda,POINT (81 7),ved,Identical,Different
+Woleaian,POINT (143.833333333 7.33333333333),woe,Identical,Different
+!Xóõ,POINT (21.5 -24),nmn,Identical,Different
+Yaka,POINT (17.5 -7),yaf,Identical,Different
+Yapese,POINT (138.166666667 9.58333333333),yap,Identical,Different
+Yareba,POINT (148.5 -9.5),yrb,Identical,Different
+Yavapai,POINT (246.66666666700002 34),yuf,Identical,Different
+Yucatec,POINT (271 20),yua,Identical,Different
+Yagaria,POINT (145.416666667 -6.33333333333),ygr,Identical,Identical
+Yukpa,POINT (287.25 10.1666666667),yup,Identical,Identical
+Zapotec (Isthmus),POINT (265 16.416667),zai,Identical,Different
+Zapotec (Juárez),POINT (263.4166666667 17.5),zaa,Identical,Different
+Zapotec (Mixtepec),POINT (263.6666666667 16.3333333333),zpm,Identical,Different
+Zoque (Francisco León),POINT (266.75 17.3333333333),zos,Identical,Different
+Zuni,POINT (251.16666666700002 35.0833333333),zun,Identical,Different
+Zapotec (Zoogocho),POINT (263.75 17.25),zpq,Identical,Different
+Abipón,POINT (299 -29),axb,Different,Different
+Abkhaz,POINT (41 43.0833333333),abk,Different,Different
+Alabama,POINT (272.5833333333 32.3333333333),akz,Different,Different
+Abenaki (Western),POINT (287.75 44),abe,Different,Different
+Achagua,POINT (287.75 4.41666666667),aca,Different,Different
+Achumawi,POINT (239 41.5),acv,Different,Different
+Achuar,POINT (284 -2.66667),acu,Different,Different
+Afrikaans,POINT (22 -31),afr,Different,Different
+Aguaruna,POINT (282 -5),agr,Different,Different
+Ahtna,POINT (215 62),aht,Different,Different
+Arikara,POINT (259.5 45.5),ari,Different,Different
+Aleut,POINT (194 54),ale,Different,Different
+Algonquin,POINT (283 46),alq,Different,Different
+Alyawarra,POINT (135 -22.5),aly,Different,Identical
+Amahuaca,POINT (287.5 -10.5),amc,Different,Identical
+Amarakaeri,POINT (289.5 -12.5),amr,Different,Different
+Arrernte (Mparntwe),POINT (136 -24),aer,Different,Identical
+Amuesha,POINT (284.5833333333 -10.5),ame,Different,Different
+Apache (Chiricahua),POINT (252 33.25),apm,Different,Different
+Apinayé,POINT (312 -5.5),apn,Different,Different
+Lokono,POINT (304.8333333333 5.5),arw,Different,Different
+Atikamekw,POINT (286 48),atj,Different,Identical
+Atakapa,POINT (266.5 30),aqp,Different,Identical
+Alutiiq,POINT (203 57),ems,Different,Different
+Atsugewi,POINT (239 40.75),atw,Different,Different
+Awa Pit,POINT (281.75 1.5),kwi,Different,Different
+Ayomán,POINT (291 11),,Different,Different
+Babungo,POINT (10.4166666667 6.11666666667),bav,Different,Different
+Baré,POINT (293 1),bae,Different,Different
+Bandjalang (Casino),POINT (153 -28.9166666667),bdy,Different,Different
+Bemba,POINT (28.25 -10),bem,Different,Different
+Beothuk,POINT (303 48),bue,Different,Identical
+Binukid,POINT (124.833333333 8.25),bkd,Different,Different
+Bikol,POINT (123.5 13.3333333333),bcl,Different,Different
+Biloxi,POINT (271.3333333333 30.5),bll,Different,Different
+Bunuba,POINT (125.75 -17.75),bck,Different,Identical
+Bandjalang,POINT (153 -28.75),bdy,Different,Identical
+Waimaha,POINT (289.75 0.333333333333),bao,Different,Different
+Baniva,POINT (292.44 5.26),bvv,Different,Different
+Boko,POINT (3.5 10.5),bqc,Different,Different
+Bora,POINT (287.6666666667 -2.16666666667),boa,Different,Different
+Bahnar,POINT (108.333333333 13.8333333333),bdq,Different,Different
+Breton,POINT (-3 48),bre,Different,Different
+Barasano,POINT (289.3333333333 -0.166666666667),bsn,Different,Different
+Basque,POINT (-3 43),eus,Different,Different
+Burushaski,POINT (74.5 36.5),bsk,Different,Different
+Buriat,POINT (108 52),bxm,Different,Different
+Bandjalang (Waalubal),POINT (152.583333333 -29.0833333333),bdy,Different,Identical
+Bandjalang (Yugumbir),POINT (153 -27.9166666667),bdy,Different,Identical
+Cacua,POINT (290 1.08333333333),cbv,Different,Different
+Chai,POINT (35.3333333333 5.33333333333),suq,Different,Different
+Camsá,POINT (283 1.16666666667),kbh,Different,Different
+Capanahua,POINT (286 -7),kaq,Different,Different
+Cashibo,POINT (284.5 -8.5),cbr,Different,Different
+Catio,POINT (283.6666666667 7.16666666667),cto,Different,Different
+Cavineña,POINT (293.5 -13.3333333333),cav,Different,Different
+Campa (Axininca),POINT (286 -12),"cni, cpc",Different,Different
+Choctaw,POINT (271.5 32.25),cho,Different,Different
+Cebuano,POINT (124 10),ceb,Different,Different
+Chicomuceltec,POINT (267.75 15.5),cob,Different,Different
+Cherokee,POINT (276.5 35.5),chr,Different,Different
+Chimariko,POINT (237 41),cid,Different,Different
+Chipewyan,POINT (254 59),chp,Different,Different
+Nivacle,POINT (299.5 -23.5),cag,Different,Different
+Chayahuita,POINT (283 -5.5),cbt,Different,Identical
+Clallam,POINT (236.25 48.0833333333),clm,Different,Different
+Colac,POINT (143.5 -38.3333333333),,Different,Different
+Chinantec (Lealao),POINT (264.0833333333 17.3333333333),cle,Different,Different
+Chimila,POINT (286 10),cbg,Different,Different
+Chemehuevi,POINT (244.83333333299998 34.3333333333),ute,Different,Different
+Comanche,POINT (258.5 33.5),com,Different,Different
+Canela,POINT (315 -7),ram,Different,Different
+Cantonese,POINT (113 23),yue,Different,Different
+Cogui,POINT (286.1666666667 11),kog,Different,Different
+Campa Pajonal Asheninca,POINT (285.75 -10.6666666667),cjo,Different,Different
+Cree (Plains),POINT (250 54),crk,Different,Different
+Chiriguano,POINT (295.6666666667 -23.6666666667),gui,Different,Different
+Carijona,POINT (287 1),cbd,Different,Identical
+Creek,POINT (275 34),mus,Different,Different
+Cornish,POINT (-5 50.3333333333),cor,Different,Different
+Crow,POINT (252 47),cro,Different,Different
+Carapana,POINT (289.25 0.833333333333),cbc,Different,Different
+Carrier,POINT (236.5 53.75),crx,Different,Different
+Chorote,POINT (297.5 -22.5),"crq, crt",Different,Different
+Cashinahua,POINT (288.1666666667 -10.5),cbs,Different,Different
+Cuicatec,POINT (263.1666666667 17.8333333333),"cut, cux",Different,Different
+Catalan,POINT (2 41.75),cat,Different,Different
+Cubeo,POINT (289.5 1.33333333333),cub,Different,Different
+Cuiba,POINT (290 6.5),cui,Different,Different
+Curripaco,POINT (291.5 2.5),kpc,Different,Different
+Cuitlatec,POINT (259 17.5),cuy,Different,Different
+Dakota,POINT (266.5 45),dak,Different,Different
+Desano,POINT (290.1666666667 0.833333333333),des,Different,Different
+Degexit'an,POINT (200 62),ing,Different,Different
+Digaro,POINT (96 28.4166666667),mhu,Different,Different
+Djabugay,POINT (145.583333333 -16.75),dyy,Different,Identical
+Djingili,POINT (134 -17.75),jig,Different,Identical
+Djapu,POINT (136 -12.6666666667),dwu,Different,Different
+Drehu,POINT (167.25 -21),dhv,Different,Different
+Danish,POINT (10 56),dan,Different,Different
+Dutch,POINT (6 52.5),nld,Different,Different
+Emberá (Northern),POINT (282.8333333333 6.83333333333),emp,Different,Different
+English,POINT (0 52),eng,Different,Different
+Ese Ejja,POINT (294 -11),ese,Different,Different
+Evenki,POINT (125 56),evn,Different,Different
+Eyak,POINT (215 60.5),eya,Different,Different
+Fijian,POINT (178 -17.8333333333),fij,Different,Different
+Finnish,POINT (25 62),fin,Different,Different
+Fox,POINT (277 43),sac,Different,Different
+French,POINT (2 48),fra,Different,Different
+Gaelic (Scots),POINT (-4 57),gla,Different,Different
+German,POINT (10 52),deu,Different,Different
+Guahibo,POINT (291 5),guh,Different,Different
+Gidabal,POINT (152.416666667 -28.4166666667),gih,Different,Different
+Guajajara,POINT (314 -5),gub,Different,Different
+Guambiano,POINT (283.3333333333 2.5),gum,Different,Different
+Guana,POINT (302 -22),gva,Different,Different
+Guanano,POINT (290.5 0.833333333333),gvc,Different,Different
+Goajiro,POINT (288 12),guc,Different,Different
+Greenlandic (East),POINT (320 65),kal,Different,Different
+Greek (Modern),POINT (22 39),ell,Different,Different
+Guató,POINT (302 -17),gta,Different,Different
+Guaraní,POINT (304 -26),gug,Different,Different
+Guugu Yimidhirr,POINT (144.833333333 -15),kky,Different,Different
+Guayabero,POINT (288 2.83333333333),guo,Different,Different
+Haida,POINT (228 53),hai,Different,Different
+Hebrew (Modern),POINT (34.8333333333 31.5),heb,Different,Different
+Hidatsa,POINT (257.5 47),hid,Different,Different
+Hiligaynon,POINT (123 10.25),hil,Different,Different
+Huambisa,POINT (282 -4),hub,Different,Different
+Hmong Daw,POINT (105 26),mww,Different,Different
+Huitoto (Minica),POINT (286 -0.333333333333),hto,Different,Different
+Huitoto (Muinane),POINT (289 -2.41666666667),hux,Different,Different
+Hup,POINT (290.75 0.166666666667),jup,Different,Different
+Huastec,POINT (260.6666666667 22.0833333333),hus,Different,Different
+Huitoto (Murui),POINT (286.5 -1),huu,Different,Different
+Hungarian,POINT (20 47),hun,Different,Different
+Hupa,POINT (236.33333333299998 41.0833333333),hup,Different,Identical
+Huave (San Mateo del Mar),POINT (265 16.2166666667),huv,Different,Different
+Ik,POINT (34.1666666667 3.75),ikx,Different,Different
+Illinois,POINT (270 40),mia,Different,Different
+Indonesian,POINT (106 0),ind,Different,Different
+Iñupiaq,POINT (199 67),esi,Different,Identical
+Inuktitut (Quebec-Labrador),POINT (287 62),ike,Different,Different
+Irish,POINT (-8 53),gle,Different,Different
+Italian,POINT (12 43),ita,Different,Different
+Ixcatec,POINT (262.8333333333 17.8333333333),ixc,Different,Different
+Jivaro,POINT (282 -2.5),jiv,Different,Identical
+Ju|'hoan,POINT (21 -19),ktz,Different,Different
+Karajá,POINT (309.6666666667 -10),kpj,Different,Identical
+Kaurna,POINT (138.5 -34.25),zku,Different,Identical
+Kashmiri,POINT (76 34),kas,Different,Different
+Karipuna (Panoan),POINT (295 -10),,Different,Different
+K'ekchí,POINT (270.1666666667 16),kek,Different,Different
+Kewa,POINT (143.833333333 -6.5),kew,Different,Different
+Kangiryuarmiut,POINT (226.25 68.3333333333),ikt,Different,Different
+Kirghiz,POINT (75 42),kir,Different,Different
+Kickapoo,POINT (276 42.25),kic,Different,Different
+Karankawa,POINT (263 28),zkk,Different,Identical
+Klamath,POINT (238.5 42.5),kla,Different,Different
+Kalispel,POINT (243 48),fla,Different,Identical
+Kalanga,POINT (27.5 -20.5),kck,Different,Different
+Kugu Nganhcara,POINT (142 -14.4166666667),uwa,Different,Different
+Kannada,POINT (76 14),kan,Different,Different
+Kaingang,POINT (308 -26),kgp,Different,Different
+Koasati,POINT (274.8333333333 34.8333333333),cku,Different,Different
+Korean,POINT (128 37.5),kor,Different,Different
+Karachay-Balkar,POINT (42 43.5),krc,Different,Different
+Karok,POINT (237 41.6666666667),kyh,Different,Identical
+Keresan (Santa Ana),POINT (253.33333333299998 35.4166666667),kee,Different,Identical
+Kutchin,POINT (214 67),gwi,Different,Different
+Katu,POINT (107.583333333 15.8333333333),"ktv, kuf",Different,Different
+Kuna,POINT (282.6666666667 8),kvn,Different,Different
+Kutenai,POINT (244 49.5),kut,Different,Different
+Kawaiisu,POINT (242.5 36),xaw,Different,Different
+Kxoe,POINT (22.5 -17.5),xuu,Different,Identical
+Koyukon,POINT (205 65),koy,Different,Different
+Lao,POINT (103 18),lao,Different,Different
+Lushootseed,POINT (238 48),lut,Different,Different
+Malagasy,POINT (47 -20),plt,Different,Different
+Mapudungun,POINT (288 -38),arn,Different,Different
+Macaguán,POINT (288.6666666667 6.5),mbn,Different,Different
+Machiguenga,POINT (287.3333333333 -12),mcb,Different,Different
+Macuna,POINT (289.8333333333 -0.333333333333),myy,Different,Different
+Mixe (Coatlán),POINT (264.3333333333 16.9166666667),mco,Different,Different
+Miwok (Central Sierra),POINT (239.66666666700002 38),csm,Different,Different
+Mocoví,POINT (299.5 -28),moc,Different,Different
+Mahican,POINT (286.5 42.6666666667),xpq,Different,Different
+Micmac,POINT (297 45),mic,Different,Different
+Miskito,POINT (276.3333333333 14),miq,Different,Different
+Mizo,POINT (92.8333333333 23.1666666667),lus,Different,Different
+Mixtec (San Juan Colorado),POINT (262 16.5),mjc,Different,Different
+Miwok (Bodega),POINT (237 38.3333333333),csi,Different,Different
+Maranungku,POINT (130 -13.6666666667),zmr,Different,Identical
+Mandarin,POINT (110 34),cmn,Different,Different
+Maidu (Northeast),POINT (239.33333333299998 40),nmu,Different,Different
+Moca,POINT (35.5 7.58333333333),moy,Different,Different
+Moghol,POINT (62 35),mhj,Different,Different
+Mohawk,POINT (285.75 43.5),moh,Different,Identical
+Movima,POINT (294.3333333333 -13.8333333333),mzp,Different,Different
+Murrinh-Patha,POINT (129.666666667 -14.6666666667),mwf,Different,Identical
+Mapoyo,POINT (293 6),mcg,Different,Different
+Martuthunira,POINT (116.5 -20.8333333333),vma,Different,Different
+Miwok (Southern Sierra),POINT (240 37.5),skd,Different,Different
+Montagnais,POINT (295 52),moe,Different,Different
+Barí,POINT (287 9),mot,Different,Different
+Massachusett,POINT (289 42.5),wam,Different,Different
+Muinane,POINT (287.5 -1),bmr,Different,Different
+Mutsun,POINT (238.5 36.8333333333),css,Different,Different
+Mundurukú,POINT (302 -7),myu,Different,Identical
+Miwok (Lake),POINT (237.33333333299998 38.9166666667),lmw,Different,Different
+Miwok (Northern Sierra),POINT (239.33333333299998 38.3333333333),nsq,Different,Identical
+Miwok (Plains),POINT (239 38),pmw,Different,Identical
+Mangarrayi,POINT (133.5 -14.6666666667),mpc,Different,Different
+Mayo,POINT (252 26),mfy,Different,Different
+Matsés,POINT (286.75 -5.41666666667),mcf,Different,Different
+Mazatec (Chiquihuitlán),POINT (263.0833333333 17.75),maq,Different,Different
+Natchez,POINT (268.6666666667 31.75),ncz,Different,Identical
+Navajo,POINT (250.62 36.33),nav,Different,Identical
+Ngäbere,POINT (278 8.66666666667),gym,Different,Different
+Ndjébbana,POINT (134.116666667 -12.1666666667),djj,Different,Identical
+Nepali,POINT (85 28),npi,Different,Different
+Nez Perce,POINT (244 46),nez,Different,Identical
+Ngiyambaa,POINT (145.5 -31.75),wyb,Different,Identical
+Ngadjumaja,POINT (123.833333333 -32.3333333333),nju,Different,Identical
+Ngandi,POINT (135 -13.8333333333),nid,Different,Different
+Nahuatl (Huauchinango),POINT (261.9166666667 20.1666666667),ncj,Different,Different
+Nahuatl (Xalitla),POINT (260.5 18),ngu,Different,Different
+Nyungar,POINT (122 -33.75),nys,Different,Different
+Nkore-Kiga,POINT (29.8333333333 -0.916666666667),cgg,Different,Different
+Ngarluma,POINT (117.5 -20.8333333333),nrl,Different,Different
+Nengone,POINT (168 -21.5),nen,Different,Different
+Norwegian,POINT (8 61),nor,Different,Different
+Nharo,POINT (20.5 -22.3333333333),nhr,Different,Different
+Naskapi,POINT (290 56),nsk,Different,Different
+Nisenan,POINT (239 39),nsz,Different,Different
+Ngaanyatjarra,POINT (126.5 -26),ntj,Different,Different
+Nunggubuyu,POINT (135.666666667 -13.75),nuy,Different,Identical
+Nukak,POINT (288.5 2.5),mbr,Different,Different
+Nung (in Vietnam),POINT (106.416666667 21.9166666667),nut,Different,Different
+Nuuchahnulth,POINT (233.33333333299998 49.6666666667),nuk,Different,Different
+Nyawaygi,POINT (146.166666667 -19),nyt,Different,Different
+Ocaina,POINT (288.25 -2.75),oca,Different,Different
+Ojibwa (Eastern),POINT (280 46),"ojg, otw",Different,Different
+Ojibwe (Minnesota),POINT (267.5 47.6666666667),ciw,Different,Identical
+Oneida,POINT (284.3333333333 43),one,Different,Identical
+Onondaga,POINT (283.8333333333 42.75),ono,Different,Identical
+Osage,POINT (266 37),osa,Different,Different
+Oromo (West-Central),POINT (37 9),gaz,Different,Different
+Panjabi,POINT (74 31),pan,Different,Different
+Poqomam,POINT (269.5 14.6666666667),poc,Different,Different
+Pemon,POINT (298 5.33333333333),aoc,Different,Different
+Piaroa,POINT (293 5),pid,Different,Different
+Pintupi,POINT (129 -23),piu,Different,Identical
+Pipil,POINT (270.4166666667 13.8333333333),ppl,Different,Different
+Piro,POINT (286.5 -11),pib,Different,Different
+Pitjantjatjara,POINT (130 -26),pjt,Different,Identical
+Paakantyi,POINT (142.5 -32.5),drl,Different,Identical
+Playero,POINT (289 7),gob,Different,Different
+Pomo (Eastern),POINT (237.33333333299998 39),peb,Different,Different
+Pangasinan,POINT (120.333333333 15.9166666667),pag,Different,Different
+Paiute (Northern),POINT (242 42),pao,Different,Different
+Polish,POINT (20 52),pol,Different,Different
+Portuguese,POINT (-8 39),por,Different,Different
+Powhatan,POINT (283.5 37.3333333333),pim,Different,Different
+Piapoco,POINT (290.5 4),pio,Different,Different
+Popoloca (San Juan Atzingo),POINT (263.5833333333 18.1666666667),poe,Different,Different
+Passamaquoddy-Maliseet,POINT (293 45),pqm,Different,Different
+Popoloca (San Vicente Coyotepec),POINT (262.1666666667 18.25),pbf,Different,Different
+Puinave,POINT (292 4),pui,Different,Different
+Quechua (Ancash),POINT (282.5 -8.5),qxa,Different,Different
+Qawasqar,POINT (285 -49),alc,Different,Different
+Quechua (Cajamarca),POINT (281.5 -7),qvc,Different,Different
+Quechua (Ecuadorean),POINT (281 -1),qug,Different,Different
+Rapanui,POINT (250.633333333 -27.1166666667),rap,Different,Different
+Resígaro,POINT (288.5 -2.41666666667),rgr,Different,Different
+Retuarã,POINT (289.3333333333 -0.5),tnc,Different,Different
+Romanian,POINT (25 46),ron,Different,Different
+Salinan,POINT (239 36),sln,Different,Different
+Sáliba (in Colombia),POINT (290 6),slc,Different,Different
+Southeast Ambrym,POINT (168.216666667 -16.3),tvk,Different,Different
+Secoya,POINT (284 -0.333333333333),sey,Different,Different
+Selknam,POINT (290 -53),ona,Different,Different
+Shipibo-Konibo,POINT (285 -7.5),shp,Different,Different
+Shilluk,POINT (31.75 9.66666666667),shk,Different,Different
+Shoshone,POINT (246 41),shh,Different,Different
+Shasta,POINT (237.33333333299998 41.8333333333),sht,Different,Identical
+Shawnee,POINT (277 40),sjw,Different,Different
+Slave,POINT (235 67),den,Different,Different
+Slavey,POINT (240 60),xsl,Different,Different
+Seneca,POINT (282.5 42.5),see,Different,Identical
+Spanish,POINT (-4 40),spa,Different,Different
+Spokane,POINT (242.25 47.6666666667),spo,Different,Different
+Siriano,POINT (289.8333333333 0.75),sri,Different,Different
+Salish (Samish Straits),POINT (237.41666666700002 48.5833333333),str,Different,Different
+Mayangna,POINT (275.5 13),yan,Different,Different
+Svan,POINT (42.5 43),sva,Different,Different
+Tacana,POINT (292 -13.5),tna,Different,Different
+Tagalog,POINT (121 15),tgl,Different,Different
+Tariana,POINT (290.8333333333 1),tae,Different,Different
+Tehuelche,POINT (292 -48),teh,Different,Different
+Thai,POINT (101 16),tha,Different,Different
+Thompson,POINT (238.25 49.75),thp,Different,Identical
+Ticuna,POINT (289.5 -4),tca,Different,Different
+Telefol,POINT (141.75 -5),tlf,Different,Different
+Tunebo,POINT (287.75 6.75),tuf,Different,Different
+Tanana (Lower),POINT (210 65),taa,Different,Different
+Toba,POINT (301 -26.5),tob,Different,Different
+Tol,POINT (273 14.6666666667),jic,Different,Different
+Totonac (Sierra),POINT (262.5833333333 19.9166666667),tos,Different,Different
+Tasmanian (Oyster Bay to Pitwater),POINT (147.75 -42.5),,Different,Identical
+Totonac (Papantla),POINT (262.6666666667 20.3333333333),top,Different,Different
+Tapieté,POINT (298.3333333333 -19.75),tpj,Different,Different
+Teribe,POINT (277.3333333333 9.33333333333),tfr,Different,Different
+Trique (Chicahuaxtla),POINT (262.1666666667 17.1666666667),trs,Different,Different
+Tausug,POINT (121 6),tsg,Different,Different
+Tümpisa Shoshone,POINT (243 37),par,Different,Different
+Tsimshian (Coast),POINT (231 52.5),tsi,Different,Different
+Tewa (San Juan Pueblo),POINT (253.91666666700002 36.0833333333),tew,Different,Different
+Tswana,POINT (26 -24),tsn,Different,Different
+Tatuyo,POINT (289.5 0.416666666667),tav,Different,Different
+Tubar,POINT (252 27),tbu,Different,Different
+Tunica,POINT (269 32.6666666667),tun,Different,Identical
+Tupi,POINT (324 -6),tpn,Different,Different
+Turkish,POINT (35 39),tur,Different,Different
+Tuscarora,POINT (282.5 36),tus,Different,Different
+Tutchone (Northern),POINT (223 63),ttm,Different,Different
+Tuyuca,POINT (289.9166666667 0.5),tue,Different,Different
+Tiwa (Northern),POINT (254.5 36.5),twf,Different,Different
+Totonac (Xicotepec de Juárez),POINT (262.1666666667 20.4166666667),too,Different,Different
+Uradhi,POINT (142.416666667 -11.9166666667),urf,Different,Different
+Urubú-Kaapor,POINT (313.5 -2.33333333333),urb,Different,Identical
+Ute,POINT (251 39),ute,Different,Different
+Wambaya,POINT (135.75 -18.6666666667),wmb,Different,Identical
+Wappo,POINT (237.5 38.5),wao,Different,Different
+Wayampi,POINT (308 1),oym,Different,Different
+Wichí,POINT (297.4166666667 -22.5),mzh,Different,Different
+Welsh,POINT (-3 52),cym,Different,Different
+Wembawemba,POINT (144 -35.3333333333),xww,Different,Different
+Wichita,POINT (262.6666666667 33.3333333333),wic,Different,Different
+Wintu,POINT (237.5 41),wnw,Different,Identical
+Wirangu,POINT (134 -32),wgu,Different,Different
+Wiyot,POINT (235.83333333299998 40.8333333333),wiy,Different,Different
+Wik Munkan,POINT (141.75 -13.9166666667),wim,Different,Different
+Winnebago,POINT (271.5 43.5),win,Different,Identical
+Warao,POINT (298.3333333333 9.33333333333),wba,Different,Different
+Wardaman,POINT (131 -15.5),wrr,Different,Different
+Warlpiri,POINT (132.333333333 -20),wbp,Different,Identical
+Wathawurrung,POINT (144 -38),wth,Different,Different
+Woiwurrung,POINT (145.5 -37.5),wyi,Different,Different
+Xârâcùù,POINT (166 -21.6666666667),ane,Different,Different
+Xerénte,POINT (311.8333333333 -10),xer,Different,Different
+Xokleng,POINT (310 -24.5),xok,Different,Identical
+Yahgan,POINT (292 -55),yag,Different,Different
+Yana,POINT (238 40.5),ynn,Different,Identical
+Yucuna,POINT (289 -0.75),ycn,Different,Different
+Yir Yoront,POINT (141.833333333 -14.8333333333),yyr,Different,Identical
+Yuki,POINT (236.5 39.6666666667),yuk,Different,Different
+Yup'ik (Central),POINT (200 59.5),esu,Different,Different
+Yuruti,POINT (289.5833333333 1),yui,Different,Different
+Yukulta,POINT (138.833333333 -17.3333333333),gcd,Different,Identical
+Yupik (Siberian),POINT (187 65),ess,Different,Different
+Yorta Yorta,POINT (146 -36),xyy,Different,Different
+Zapotec (Mitla),POINT (263.75 16.8),zaw,Different,Different
+Popoluca (Sierra),POINT (264.8333333333 18.3333333333),poi,Different,Different
+Zulu,POINT (30 -30),zul,Different,Different

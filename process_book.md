@@ -261,3 +261,55 @@ Date of entry:
 - pandas documentation
 - https://www.geeksforgeeks.org/python/using-pandas-crosstab-to-create-a-bar-plot/
 - many many more pages I looked at briefly
+
+
+
+---
+---
+
+# Dec 9
+
+**Worked on:**
+- rearranging cleaning of data
+- plotting other aspects of the data
+
+**Problems:**
+- a site I acces using my code (wals.info) went down repeatedly, causing a lot of delays in working on things today
+- I kept getting stuck coneptualizing/planning exactly how the data needed to be arranged in order to plot it in different ways
+- I have not yet found a good way to put everything into one document
+
+**Learned:**
+- I've seen so many pages and examples and documentation but I doubt I'll remember most of it
+- Not only was it difficult to make a bar chart with the primary language counts, a heatmap made more sense as a contingency table equivalent and was much much easier
+- there is something called seaborn which also uses matplotlib and makes it easy to make heatmaps
+- it's going to be 
+
+**Some of the resources used:**
+- pandas documentation
+- many google searches
+- many stack overflow pages looked at
+- https://stackoverflow.com/questions/63014596/combining-two-stacked-bar-plots-for-a-grouped-stacked-bar-plot
+- uva ai chat (mainly a massive waste of time, as usual)
+
+---
+---
+
+# Dec 10
+**Worked on:**
+- plotting and organizing (test) data in order to plot (resulting in about 50 lines of code in my test file)
+
+**Problems:**
+- difficult to find exactly the information I wanted from various sources
+- was difficult at first to keep values organized and not mix them up (since both of my features contain values named "Identical" and "Different", which of means something different per feature)
+
+**Learned:**
+- how to overlay two figures into one with matplotlib
+- fun plot customization, like bar texture (hatch)
+- pandas crosstab() result can be made directly into a dataframe. that was a close save, I almost went down the rabbit hole of trying to manually do all the data transformation to get it there
+
+**Resources:**
+- I looked at many more than listed here: google searches, stack overflows, reddit posts, documentation
+- https://stackoverflow.com/questions/63014596/combining-two-stacked-bar-plots-for-a-grouped-stacked-bar-plot
+- https://python-graph-gallery.com/6-change-bars-texture/
+- https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.html
+- chatbot again, made things a lot harder sometimes. helped a little bit at one point for clarifying a thing or two

@@ -1,43 +1,45 @@
 TO DO!
 
-RQ: Does a distinction between 'hand' and 'arm' relate to a distinction between 'finger' and 'hand'?
-(if it was available on WALS, I would love to see the relation between 'hand' and 'arm' distinctions and 'leg' vs 'foot' distinctions)
+OTHER WAYS TO EXPLORE DATA? not enough time...
 
 DONE Find out how to get language family from glottolog
 
     columns present in both WALS and glottolog: macroarea, longitude, latitude. keep all? compare between? just pick one and go with that?
     - for now I will stick with the glottolog macroarea, longitude, latitude, and family. but that's arbitrary.
 
-DONE Find out how to visually connect languages of the same family?
-    options:
-    - X connecting lines for family items
-    - X shaded area including all points within a family
-    - TRY: color by family, shape by feature value?
-    - TRY: instead of color, boldness: the contrast between "identical" and "different" is still indicated by color, but when you hover over a family, that family switches from a contrast within cool tones (blue purple) to a contrast within red tones (red orange)
+DONE Find out how to visually connect languages of the same family
 
 DONE Find out how to change the colors on geopandas
 
 Data cleaning
-    - Change family so that instead of filling with whitespace, it fills with the language's own name, or subfamily. We don't want one family called '' that contains all isolates; that doesn't make sense
-    - Fix the fact that there is a family named "other"
-    - Clean up the column names / change the labels in the map so they're readable
+DONE -Change family so that instead of filling with whitespace, it fills with the language's own name. We don't want one family called '' that contains all isolates; that doesn't make sense
 
-ISSUES TO FIX:
-- Duplicate iso-codes have been removed by removing all languages with duplicate codes. Unfortunately this results in the loss of a handful of languages' data; potentially, four data points could be restored by keeping the first of each, but would require some arbitration on which to keep
-- MAYBE it would be better to merge wals dfs together by name (since it's the same on wals), then take the table, and only then remove duplicates for the macroarea and map plotting?
+KEEP IN MIND:
+- languages with no iso code or duplicate iso codes are not removed for the sake of the first table. but in order to join them with the other data (langauge family, macroarea) these duplicates are removed
+- wals gdfs are merged by name now
 
-- not sure how to get all four variables out onto the map. Which is better:
-    a) take a different approach and map each variable on its own (ie, one gdf.explore() for variable 1, one gdf.explore() for variable 2, and one gdf.explore() for language family). ideally I'd find a way to color map it as well depending on how many total combinations there are
-    b) make the value of 'final_category' a list, then combine them together when merging the two dfs?
-
-- might need to undo the extra column i made called 'final_category'
-
-MAP:
+MAP^^^:
 - reorder it so family map comes first, then the others will be on top by default.
+- pick colors, make less ugly
+    - do one layer per feature, find ways to combine transparent colors so they make new ones
+    - or, alternately, form a new df with one fourway column, and plot that with four colors (clearer for perception I think)
+- LABELS: DON'T LET THEM BE UGLY
 
-MACROAREA GRAPH:
-- find out how to make the bar graph per one feature, then the combined one
+PLOT:
+- title for heatmap
+- lbaels
 
-OTHER WAYS TO EXPLORE DATA?
+MACROAREA GRAPH: DONE
+    TO DO: apply it to the correct data
+
+DOUBLE CHECK: Fixed the fact that there is a family named "other" (still not sure if it worked, because of case sensitivity)
+
+CLEAN EVERYTHING UP: IT's UGLY
 
 MAKE ONE DOCUMENT WHERE IT CAN ALL BE ACCESSED
+
+---
+---
+
+Rsearch aim: Investigating the relation between appendage vocabulary.
+Research question(s): Do languages that differentiate between "finger" and "hand" also differentiate between "hand" and "arm"? What is the most common configuration for specifity of finger/hand/arm vocabulary, and how is this represented in different language families and areas of the world?
