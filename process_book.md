@@ -320,13 +320,13 @@ ___
 # Dec 11
 
 **Worked on:**
-Everything
+Everything - I spent my entire day making changes and organizing and tweaking and labeling and organizing and so on. I hope it's at least nice to look at after today. 
 
 **Problems:**
 - don't save geo data to csv! then it's not geo data anymore!
 
 **Resources:**
-As usual, these are mostly just examples, and I haven't actually kept track of the dozens of different sites and pages I've actually looked at.
+As usual, these are mostly just random examples; I haven't actually kept track of the dozens of different sites and pages I've actually looked at.
 - https://geopandas.org/en/v1.1.1/docs/reference/api/geopandas.GeoDataFrame.to_file.html
 - https://geopandas.org/en/v1.1.1/docs/reference/api/geopandas.read_file.html
 - https://stackoverflow.com/questions/2969867/how-do-i-add-space-between-the-ticklabels-and-the-axes

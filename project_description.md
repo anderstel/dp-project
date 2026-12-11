@@ -18,6 +18,7 @@ The overall goal, then, was to make a comparison across the languages in the com
 
 ## Notes on the code itself
 - Every wals feature has an id on their website, starting from '1A' with numbers going up from there. I ended up using this id to get information from WALS since this is how they specify the different feature pages in the address.
+- The WALS languages and the Glottolog languages have their own ids, but they do share one thing: ISO-639-3 codes. I don't know exactly what they are, but they are unique and they're how I merged the data from the two sources. However, due to some duplication where different varieties share the same code
 
 - I had hoped to make the code more generalizable in the case that I might want to switch to comparing two other features (so I wouldn't have to go and manually rename everything called "finger and hand" and "hand and arm"). While the names themselves are stored in variables (for the most part), I would say the code is still very much specified to only work with these two features, which each contain only two possible values; if the feature had more levels, like the Basic Word Order feature I mentioned earlier, the code would need a large amount of adjusting.
 
