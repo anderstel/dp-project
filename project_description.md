@@ -1,0 +1,26 @@
+# Project description
+## Main description
+**Research aim:** Investigating the relation between appendage vocabulary
+
+**Research question(s):** Do languages that differentiate between "finger" and "hand" also differentiate between "hand" and "arm" (and vice versa)? What is the most common configuration for specificity of finger/hand/arm vocabulary, and how is this represented in different language families and areas of the world?
+
+**Background**
+
+I originally started by considering how I could use data from two well-known linguistic databases that I've encountered so far as a Linguistics bachelor student: World Atlas of Language Structures Online (WALS), which stores maps of particular traits about languages and how different languages handle different things (be it syntax, phonetics, semantics, etc.); and Glottolog, which "provides a comprehensive catalogue of the world's languages, language families and dialects" (wals.info, glottolog.org). The original goal was to take two interesting language features that are recorded for approximately the same sample of languages (from WALS), then combine that with data from Glottolog to group the languages by area or family.
+
+While WALS contains many language features, they are often quite specific to certain academic subdomains of linguistics, and can have varying levels per feature. One example of a language feature found on WALS is “Basic Word Order”, which contains values such as “subject-verb-object (SVO)”, “subject-object-verb (SOV)”, “verb-subject-object (VSO)”, and so on. This is decently accessible to non-linguist audiences, I think, but still could get muddy, as it contains 7 different levels, and is maybe not as fun. And by far most of the language features on WALS are a lot more esoteric, making them hard for even me, a linguistics student, to understand.
+
+All that in mind, I wanted to choose a research topic that both I and the DP audience would appreciate. So I browsed through different WALS features and chose two very accessible language features that came from a mostly identical and fairly large sample of languages: feature 1 being whether languages have distinct or identical words for "hand" and "arm", and feature 2 being whether languages have distinct or identical words for "finger" and "hand". 
+
+Additionally, there is the Glottolog source that I wanted to incorporate; since Glottolog contains language family data, my goal became to group languages together by family (which became less of a primary objective as the project progressed, but I still did it.
+
+The overall goal, then, was to make a comparison across the languages in the combined WALS sample from the two features, see how these hand-arm and finger-hand vocabulary distinctions relate, and visualize a few aspects of this—and on top of that, include meaningful family (and other) information from Glottolog. That is what I did.
+
+## Notes on the code itself
+- Every wals feature has an id on their website, starting from '1A' with numbers going up from there. I ended up using this id to get information from WALS since this is how they specify the different feature pages in the address.
+
+- I had hoped to make the code more generalizable in the case that I might want to switch to comparing two other features (so I wouldn't have to go and manually rename everything called "finger and hand" and "hand and arm"). While the names themselves are stored in variables (for the most part), I would say the code is still very much specified to only work with these two features, which each contain only two possible values; if the feature had more levels, like the Basic Word Order feature I mentioned earlier, the code would need a large amount of adjusting.
+
+- Originally it was all one python program, but separating the code into two ( ```wals_geo_data.py``` and ```visualize_and_map.py```) made a lot of sense and made everything feel much more controlled and organized. But my big issue with this change is that the feature title is retrieved in ```wals_geo_data.py``` but not passed over somehow to ```visualize_and_map.py```, where I decided to just reassign the feature title variables myself. I looked into maybe adding it to the output file that would end up being read into ```visualize_and_map.py```, but could not quickly see an easy way to do this, so I left it how it is. It does strike me as problematic, though.
+
+- I’ve commented out a chunk of code in the map function (```save_interactive_feature_map()```) in the ```visualze_and_map.py``` program; generally I think this is not a good idea to do. But essentially, I had had two additional layers present on the map which each corresponded to one of my two WALS features. That way the viewer could, if desired, toggle on either the ‘hand and arm’ map or the ‘finger and hand’ map just to have a look at those on their own. However, there was no simple way to clear up the geojson map legends (which all spawn directly on top of each other) which was just too messy looking. I looked into solutions, but they were all way too complicated for me to delve into given the fact that there are no keywords that could change them in geopandas ```gdf.explore()```, which is what I used to make the interactive map.

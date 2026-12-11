@@ -308,8 +308,28 @@ Date of entry:
 - pandas crosstab() result can be made directly into a dataframe. that was a close save, I almost went down the rabbit hole of trying to manually do all the data transformation to get it there
 
 **Resources:**
-- I looked at many more than listed here: google searches, stack overflows, reddit posts, documentation
+- I looked at many more than listed here: google searches, stack overflows, reddit posts, matplotlib documentation, pandas documentation, etc.
 - https://stackoverflow.com/questions/63014596/combining-two-stacked-bar-plots-for-a-grouped-stacked-bar-plot
 - https://python-graph-gallery.com/6-change-bars-texture/
 - https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.html
 - chatbot again, made things a lot harder sometimes. helped a little bit at one point for clarifying a thing or two
+
+___
+___
+
+# Dec 11
+
+**Worked on:**
+Everything
+
+**Problems:**
+- don't save geo data to csv! then it's not geo data anymore!
+
+**Resources:**
+As usual, these are mostly just examples, and I haven't actually kept track of the dozens of different sites and pages I've actually looked at.
+- https://geopandas.org/en/v1.1.1/docs/reference/api/geopandas.GeoDataFrame.to_file.html
+- https://geopandas.org/en/v1.1.1/docs/reference/api/geopandas.read_file.html
+- https://stackoverflow.com/questions/2969867/how-do-i-add-space-between-the-ticklabels-and-the-axes
+- https://geopandas.org/en/stable/docs/reference/api/geopandas.GeoDataFrame.explore.html
+- https://python-visualization.github.io/folium/latest/reference.html#folium.features.GeoJsonTooltip
+- https://stackoverflow.com/questions/34010205/adding-caption-below-x-axis-for-a-scatter-plot-using-matplotlib

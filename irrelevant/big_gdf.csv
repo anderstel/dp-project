@@ -1,0 +1,572 @@
+name,geometry,iso_codes,Hand and Arm,Finger and Hand,macroarea,family
+Amharic,POINT (38 10),amh,Identical,Different,Africa,Afro-Asiatic
+Arabic (Moroccan),POINT (-6 34),ary,Identical,Different,Africa,Afro-Asiatic
+Apache (Jicarilla),POINT (256 36.5833333333),apj,Identical,Different,North America,Na-Dene
+Apache (Western),POINT (250 33.75),apw,Identical,Identical,North America,Na-Dene
+Arosi,POINT (161.333333333 -10.25),aia,Identical,Different,Papunesia,Austronesian
+Armenian (Western),POINT (43.5 38.5),hyw,Identical,Different,Eurasia,Indo-European
+'Are'are,POINT (161.166666667 -9.25),alu,Identical,Different,Papunesia,Austronesian
+Awa,POINT (145.75 -6.66666666667),awb,Identical,Different,Papunesia,Trans-New Guinea
+Aymara (Central),POINT (291 -17),ayr,Identical,Different,South America,Aymaran
+Bambara,POINT (-7.5 12.5),bam,Identical,Different,Africa,Mande
+Bagiro,POINT (20.5833333333 4.33333333333),fuu,Identical,Different,Africa,Central Sudanic
+Blackfoot,POINT (247.33333333299998 50),bla,Identical,Different,North America,Algic
+Baale,POINT (34.5 6.5),koe,Identical,Different,Africa,Eastern Sudanic
+Belorussian,POINT (28 54),bel,Identical,Different,Eurasia,Indo-European
+Beng,POINT (-4.25 7.83333333333),nhb,Identical,Different,Africa,Mande
+Boruca,POINT (276.75 8.83333333333),brn,Identical,Different,North America,Chibchan
+Bontok,POINT (120.916666667 17.0833333333),lbk,Identical,Different,Papunesia,Austronesian
+Cabécar,POINT (276.5833333333 9.75),cjp,Identical,Different,North America,Chibchan
+Cahuilla,POINT (243.75 33.5),chl,Identical,Identical,North America,Uto-Aztecan
+Cakchiquel,POINT (269 14.5),cak,Identical,Different,North America,Mayan
+Carib,POINT (304 5.5),car,Identical,Different,South America,Cariban
+Cayapa,POINT (281 0.666666666667),cbi,Identical,Different,South America,Barbacoan
+Chocho,POINT (262.5833333333 17.6666666667),coz,Identical,Different,North America,Oto-Manguean
+Chickasaw,POINT (272 34),cic,Identical,Different,North America,Muskogean
+Cocopa,POINT (245 32.3333333333),coc,Identical,Identical,North America,Hokan
+Chamorro,POINT (144.75 13.45),cha,Identical,Different,Papunesia,Austronesian
+Chuj,POINT (268.4166666667 15.9166666667),cac,Identical,Different,North America,Mayan
+Chehalis (Upper),POINT (237 46.5833333333),cjh,Identical,Different,North America,Salishan
+Chontal (Highland),POINT (264.25 16.25),chd,Identical,Different,North America,Hokan
+Chrau,POINT (107.5 10.75),crw,Identical,Different,Eurasia,Austro-Asiatic
+Cham (Western),POINT (105.5 12),cja,Identical,Different,Eurasia,Austronesian
+Chumash (Ineseño),POINT (239.75 34.6666666667),inz,Identical,Different,North America,Chumash
+Comecrudo,POINT (261 25.8333333333),xcm,Identical,Identical,North America,Hokan
+Chontal Maya,POINT (267.4166666667 18.1666666667),chf,Identical,Different,North America,Mayan
+Cofán,POINT (282.8333333333 0.166666666667),con,Identical,Different,South America,Cofán
+Chol,POINT (267.5 17.75),ctu,Identical,Different,North America,Mayan
+Cora,POINT (255.16666666700002 22.1666666667),crn,Identical,Different,North America,Uto-Aztecan
+Carolinian,POINT (145.75 15.2),cal,Identical,Different,Papunesia,Austronesian
+Chinantec (San Felipe Usila),POINT (263.5 17.9166666667),cuc,Identical,Different,North America,Oto-Manguean
+Diola-Kasa,POINT (-16.75 12.5),csk,Identical,Different,Africa,Niger-Congo
+Chatino (Tataltepec),POINT (262.4166666667 16.1666666667),cta,Identical,Different,North America,Oto-Manguean
+Catawba,POINT (279.5 35.5),chc,Identical,Different,North America,Siouan
+Chuukese,POINT (151.75 7.33333333333),chk,Identical,Different,Papunesia,Austronesian
+Cheyenne,POINT (265 47),chy,Identical,Different,North America,Algic
+Czech,POINT (15 50),ces,Identical,Different,Eurasia,Indo-European
+Damana,POINT (286.5 11),mbp,Identical,Different,South America,Chibchan
+Dumagat (Casiguran),POINT (122 16.3333333333),dgc,Identical,Different,Papunesia,Austronesian
+Diegueño (Mesa Grande),POINT (243.83333333299998 32.6666666667),dih,Identical,Identical,North America,Hokan
+Efik,POINT (8.5 4.91666666667),efi,Identical,Different,Africa,Niger-Congo
+Ekari,POINT (135.5 -3.83333333333),ekg,Identical,Different,Papunesia,Trans-New Guinea
+Enga,POINT (143.666666667 -5.5),enq,Identical,Different,Papunesia,Trans-New Guinea
+Fore,POINT (145.5 -6.75),for,Identical,Different,Papunesia,Trans-New Guinea
+Futuna-Aniwa,POINT (170.216666667 -19.5333333333),fut,Identical,Different,Papunesia,Austronesian
+Gade,POINT (7.41666666667 8.66666666667),ged,Identical,Different,Africa,Niger-Congo
+Georgian,POINT (44 42),kat,Identical,Different,Eurasia,Kartvelian
+Gitksan,POINT (232.25 55.3333333333),git,Identical,Different,North America,Tsimshianic
+Gününa Küne,POINT (293 -41),pue,Identical,Different,South America,Chonan
+Gurma,POINT (1 12.25),gux,Identical,Different,Africa,Niger-Congo
+Gula (in Central African Republic),POINT (22.5 9.5),kcm,Identical,Different,Africa,Central Sudanic
+Hausa,POINT (7 12),hau,Identical,Different,Africa,Afro-Asiatic
+Hawaiian,POINT (204.5 19.5833333333),haw,Identical,Identical,Papunesia,Austronesian
+Hopi,POINT (250 36),hop,Identical,Different,North America,Uto-Aztecan
+Huichol,POINT (256 22),hch,Identical,Different,North America,Uto-Aztecan
+Ifugao (Batad),POINT (121.083333333 16.8333333333),ifb,Identical,Different,Papunesia,Austronesian
+Igbo,POINT (7.33333333333 6),ibo,Identical,Different,Africa,Niger-Congo
+Ika,POINT (286.25 10.6666666667),arh,Identical,Different,South America,Chibchan
+Ilocano,POINT (121 16),ilo,Identical,Different,Papunesia,Austronesian
+Itawis,POINT (121.5 17.75),itv,Identical,Different,Papunesia,Austronesian
+Itzaj,POINT (270.1666666667 17),itz,Identical,Different,North America,Mayan
+Ixil,POINT (269 15.5),ixl,Identical,Different,North America,Mayan
+Jakaltek,POINT (268.3333333333 15.6666666667),jac,Identical,Different,North America,Mayan
+Jeh,POINT (107.833333333 15.1666666667),jeh,Identical,Different,Eurasia,Austro-Asiatic
+Jur Mödö,POINT (30 6),bex,Identical,Different,Africa,Central Sudanic
+Japanese,POINT (140 37),jpn,Identical,Different,Eurasia,Japanese
+Kâte,POINT (147.75 -6.5),kmg,Identical,Different,Papunesia,Trans-New Guinea
+Kazakh,POINT (70 50),kaz,Identical,Different,Eurasia,Altaic
+Kadazan,POINT (117.166666667 5.91666666667),kzj,Identical,Different,Papunesia,Austronesian
+Kanjobal (Eastern),POINT (268.3333333333 15.3333333333),kjb,Identical,Different,North America,Mayan
+Koromfe,POINT (-0.916666666667 14.25),kfz,Identical,Different,Africa,Niger-Congo
+Khalkha,POINT (105 47),khk,Identical,Different,Eurasia,Altaic
+Khaling,POINT (86.6666666667 27.5),klr,Identical,Different,Eurasia,Sino-Tibetan
+Khakas,POINT (90 53),kjh,Identical,Different,Eurasia,Altaic
+Kiowa,POINT (261 37),kio,Identical,Different,North America,Kiowa-Tanoan
+Kisi,POINT (-10.1666666667 8.83333333333),kss,Identical,Different,Africa,Niger-Congo
+Koreguaje,POINT (284.5 1),coe,Identical,Different,South America,Tucanoan
+Kankanay,POINT (120.583333333 16.75),kne,Identical,Different,Papunesia,Austronesian
+Kiliwa,POINT (244.33333333299998 31.3333333333),klb,Identical,Different,North America,Hokan
+Kham,POINT (82.75 28.5),kjl,Identical,Different,Eurasia,Sino-Tibetan
+Kalmyk,POINT (83 44),xal,Identical,Different,Eurasia,Altaic
+Kanuri,POINT (13 12),knc,Identical,Different,Africa,Saharan
+Kongo,POINT (15 -5),kng,Identical,Different,Africa,Niger-Congo
+Kosraean,POINT (163 5.3),kos,Identical,Different,Papunesia,Austronesian
+Kapingamarangi,POINT (154.75 1.05),kpg,Identical,Different,Papunesia,Austronesian
+Krongo,POINT (30 10.5),kgo,Identical,Different,Africa,Kadu
+Kituba,POINT (17.5 -5),ktu,Identical,Different,Africa,other
+Kumyk,POINT (47.3333333333 43),kum,Identical,Different,Eurasia,Altaic
+Kwaio,POINT (161 -8.95),kwd,Identical,Different,Papunesia,Austronesian
+Kanjobal (Western),POINT (268.1666666667 15.8333333333),knj,Identical,Different,North America,Mayan
+Lau,POINT (161.5 -9.58333333333),llu,Identical,Different,Papunesia,Austronesian
+Lenakel,POINT (169.25 -19.45),tnl,Identical,Different,Papunesia,Austronesian
+Lezgian,POINT (47.8333333333 41.6666666667),lez,Identical,Different,Eurasia,Nakh-Daghestanian
+Lithuanian,POINT (24 55),lit,Identical,Different,Eurasia,Indo-European
+Lonwolwol,POINT (168 -16.2166666667),crc,Identical,Different,Papunesia,Austronesian
+Luiseño,POINT (242.83333333299998 33.3333333333),lui,Identical,Different,North America,Uto-Aztecan
+Maba,POINT (20.8333333333 13.75),mde,Identical,Different,Africa,Maban
+Maithili,POINT (86 26),mai,Identical,Different,Eurasia,Indo-European
+Maori,POINT (176 -40),mri,Identical,Different,Papunesia,Austronesian
+Mazahua,POINT (260.0833333333 19.4166666667),maz,Identical,Different,North America,Oto-Manguean
+Mbay,POINT (17.5 8.25),myb,Identical,Different,Africa,Central Sudanic
+Meryam Mir,POINT (144.083333333 -9.91666666667),ulk,Identical,Different,Papunesia,Eastern Trans-Fly
+Mangghuer,POINT (102 36),mjg,Identical,Different,Eurasia,Altaic
+Marathi,POINT (76 19),mar,Identical,Different,Eurasia,Indo-European
+Midob,POINT (26.25 15.0833333333),mei,Identical,Different,Africa,Eastern Sudanic
+Miju,POINT (96 29),mxj,Identical,Different,Eurasia,Sino-Tibetan
+Manchu,POINT (127.5 49.5),mnc,Identical,Different,Eurasia,Altaic
+Mojave,POINT (245.41666666700002 34.6666666667),mov,Identical,Different,North America,Hokan
+Mokilese,POINT (159.75 6.66666666667),mkj,Identical,Different,Papunesia,Austronesian
+Mopan,POINT (271.3333333333 16.5833333333),mop,Identical,Different,North America,Mayan
+Mosetén,POINT (292.1666666667 -14.75),cas,Identical,Different,South America,Mosetenan
+Munsee,POINT (285.3333333333 41.5),umu,Identical,Different,North America,Algic
+Marshallese,POINT (171.05 7.11666666667),mah,Identical,Different,Papunesia,Austronesian
+Mixe (Totontepec),POINT (264 17.25),mto,Identical,Different,North America,Mixe-Zoque
+Mumuye,POINT (11.6666666667 9),mzm,Identical,Different,Africa,Niger-Congo
+Mupun,POINT (8.83333333333 9.5),sur,Identical,Different,Africa,Afro-Asiatic
+Muyuw,POINT (152.75 -9.08333333333),myw,Identical,Different,Papunesia,Austronesian
+Manobo (Western Bukidnon),POINT (124.75 7.66666666667),mbb,Identical,Different,Papunesia,Austronesian
+Mixtec (San Miguel el Grande),POINT (262.43333333329997 17.05),mig,Identical,Different,North America,Oto-Manguean
+Mixtec (Chayuco),POINT (262.1666666667 16.4166666667),mih,Identical,Different,North America,Oto-Manguean
+Malayalam,POINT (76.5 10),mal,Identical,Different,Eurasia,Dravidian
+Nasioi,POINT (155.583333333 -6.33333333333),nas,Identical,Different,Papunesia,South Bougainville
+Nubian (Dongolese),POINT (30.75 18.25),dgl,Identical,Different,Africa,Eastern Sudanic
+Ngizim,POINT (10.9166666667 12.0833333333),ngi,Identical,Identical,Africa,Afro-Asiatic
+Nahuatl (Tetelcingo),POINT (261 19.6666666667),nhg,Identical,Different,North America,Uto-Aztecan
+Niuean,POINT (189.883333333 -19.05),niu,Identical,Different,Papunesia,Austronesian
+Nukuoro,POINT (154.916666667 3.83333333333),nkr,Identical,Different,Papunesia,Austronesian
+Nanumea,POINT (176.116666667 -5.66666666667),tvl,Identical,Different,Papunesia,Austronesian
+Noghay,POINT (46 44),nog,Identical,Different,Eurasia,Altaic
+Nomatsiguenga,POINT (285.5 -11.6666666667),not,Identical,Different,South America,Arawakan
+Nahuatl (Pajapan),POINT (265.25 18.25),nhp,Identical,Different,North America,Uto-Aztecan
+Nahuatl (Sierra de Zacapoaxtla),POINT (262.6666666667 19.5833333333),azz,Identical,Different,North America,Uto-Aztecan
+Nyamwezi,POINT (33 -5),nym,Identical,Different,Africa,Niger-Congo
+Okanagan,POINT (241.5 49.5),oka,Identical,Different,North America,Salishan
+Oriya (Kotia),POINT (83 18.3333333333),ort,Identical,Different,Eurasia,Indo-European
+Olutec,POINT (265 17.95),plo,Identical,Different,North America,Mixe-Zoque
+O'odham,POINT (248 32),ood,Identical,Different,North America,Uto-Aztecan
+Orejón,POINT (287.5 -2.83333333333),ore,Identical,Different,South America,Tucanoan
+Otomí (Santiago Mexquititlan),POINT (259.916666667 20.0833333333),otq,Identical,Different,North America,Oto-Manguean
+Pacoh,POINT (107.083333333 16.4166666667),pac,Identical,Identical,Eurasia,Austro-Asiatic
+Páez,POINT (284 2.66666666667),pbb,Identical,Different,South America,Páezan
+Palauan,POINT (134.583333333 7.5),pau,Identical,Different,Papunesia,Austronesian
+Pero,POINT (11 9.58333333333),pip,Identical,Different,Africa,Afro-Asiatic
+Pohnpeian,POINT (158.25 6.88333333333),pon,Identical,Different,Papunesia,Austronesian
+Piratapuyo,POINT (290.5 0.333333333333),pir,Identical,Different,South America,Tucanoan
+Puluwat,POINT (149.333333333 7.33333333333),puw,Identical,Different,Papunesia,Austronesian
+Purépecha,POINT (258.333333333 19.5),tsz,Identical,Different,North America,Tarascan
+Quiché,POINT (268.5833333333 15),quc,Identical,Different,North America,Mayan
+Quileute,POINT (235.75 47.9166666667),qui,Identical,Identical,North America,Chimakuan
+Rade,POINT (108.5 13),rad,Identical,Different,Eurasia,Austronesian
+Rama,POINT (276.25 11.75),rma,Identical,Different,North America,Chibchan
+Roglai (Northern),POINT (108.833333333 12.1666666667),rog,Identical,Different,Eurasia,Austronesian
+Rengao,POINT (107.833333333 14.5833333333),ren,Identical,Different,Eurasia,Austro-Asiatic
+Rennellese,POINT (160.25 -11.6166666667),mnv,Identical,Different,Papunesia,Austronesian
+Russian,POINT (38 56),rus,Identical,Different,Eurasia,Indo-European
+Samoan,POINT (188.166666667 -13.9166666667),smo,Identical,Different,Papunesia,Austronesian
+Sayula Popoluca,POINT (265 17.8333333333),pos,Identical,Different,North America,Mixe-Zoque
+Serbian-Croatian,POINT (19 44),hbs,Identical,Different,Eurasia,Indo-European
+Sedang,POINT (108 14.8333333333),sed,Identical,Different,Eurasia,Austro-Asiatic
+Seri,POINT (248 29),sei,Identical,Identical,North America,Hokan
+Shona,POINT (31 -18),sna,Identical,Different,Africa,Niger-Congo
+Shuswap,POINT (240 52),shs,Identical,Different,North America,Salishan
+Siona,POINT (283.75 0.333333333333),snn,Identical,Different,South America,Tucanoan
+Semai,POINT (101.666666667 4.33333333333),sea,Identical,Different,Eurasia,Austro-Asiatic
+Sahaptin (Umatilla),POINT (241.5 45.6666666667),uma,Identical,Different,North America,Penutian
+Sinhala,POINT (80.5 7),sin,Identical,Different,Eurasia,Indo-European
+Saami (Northern),POINT (24 69),sme,Identical,Different,Eurasia,Uralic
+Solon,POINT (120 48),evn,Identical,Different,Eurasia,Altaic
+Sonsorol-Tobi,POINT (132.25 5.33333333333),sov,Identical,Different,Papunesia,Austronesian
+Squamish,POINT (236.83333333299998 49.6666666667),squ,Identical,Different,North America,Salishan
+Santali,POINT (87 24.5),sat,Identical,Different,Eurasia,Austro-Asiatic
+Susu,POINT (-13 10),sus,Identical,Different,Africa,Mande
+Slovak,POINT (20 49),slk,Identical,Different,Eurasia,Indo-European
+Swahili,POINT (39 -6.5),swh,Identical,Different,Africa,Niger-Congo
+Tahitian,POINT (210.416666667 -17.6666666667),tah,Identical,Identical,Papunesia,Austronesian
+Tigré (Beni Amer),POINT (38 15.5),tig,Identical,Different,Africa,Afro-Asiatic
+Tarahumara (Central),POINT (252.5 27.5),tar,Identical,Different,North America,Uto-Aztecan
+Tangga,POINT (153.2 -3.46666666667),hrc,Identical,Different,Papunesia,Austronesian
+Tibetan (Standard Spoken),POINT (91 30),bod,Identical,Different,Eurasia,Sino-Tibetan
+Turkmen,POINT (58 40),tuk,Identical,Different,Eurasia,Altaic
+Tlapanec,POINT (261 17.0833333333),tcf,Identical,Different,North America,Oto-Manguean
+Tamil,POINT (78.5 11),tam,Identical,Different,Eurasia,Dravidian
+Turkana,POINT (35.5 3),tuv,Identical,Different,Africa,Eastern Sudanic
+Tanaina,POINT (210 62),tfn,Identical,Different,North America,Na-Dene
+Toaripi,POINT (146.25 -8.33333333333),tqo,Identical,Different,Papunesia,Eleman
+Tojolabal,POINT (268.5 16.3333333333),toj,Identical,Different,North America,Mayan
+Tok Pisin,POINT (147.166666667 -9.5),tpi,Identical,Different,Papunesia,other
+Tsafiki,POINT (280.6666666667 -1),cof,Identical,Different,South America,Barbacoan
+Tuamotuan,POINT (216 -17),pmt,Identical,Identical,Papunesia,Austronesian
+Tucano,POINT (290.8333333333 0.5),tuo,Identical,Different,South America,Tucanoan
+Tatar,POINT (49.5 56),tat,Identical,Different,Eurasia,Altaic
+Tzeltal,POINT (267.75 16.8333333333),tzh,Identical,Different,North America,Mayan
+Tzotzil,POINT (267.3333333333 16.5),tzo,Identical,Different,North America,Mayan
+Udihe,POINT (136.25 47.6666666667),ude,Identical,Different,Eurasia,Altaic
+Ukrainian,POINT (33 49),ukr,Identical,Different,Eurasia,Indo-European
+Vedda,POINT (81 7),ved,Identical,Different,Eurasia,Indo-European
+Woleaian,POINT (143.833333333 7.33333333333),woe,Identical,Different,Papunesia,Austronesian
+!Xóõ,POINT (21.5 -24),nmn,Identical,Different,Africa,Tu
+Yaka,POINT (17.5 -7),yaf,Identical,Different,Africa,Niger-Congo
+Yapese,POINT (138.166666667 9.58333333333),yap,Identical,Different,Papunesia,Austronesian
+Yareba,POINT (148.5 -9.5),yrb,Identical,Different,Papunesia,Trans-New Guinea
+Yavapai,POINT (246.66666666700002 34),yuf,Identical,Different,North America,Hokan
+Yucatec,POINT (271 20),yua,Identical,Different,North America,Mayan
+Yagaria,POINT (145.416666667 -6.33333333333),ygr,Identical,Identical,Papunesia,Trans-New Guinea
+Yukpa,POINT (287.25 10.1666666667),yup,Identical,Identical,South America,Cariban
+Zapotec (Isthmus),POINT (265 16.416667),zai,Identical,Different,North America,Oto-Manguean
+Zapotec (Juárez),POINT (263.4166666667 17.5),zaa,Identical,Different,North America,Oto-Manguean
+Zapotec (Mixtepec),POINT (263.6666666667 16.3333333333),zpm,Identical,Different,North America,Oto-Manguean
+Zoque (Francisco León),POINT (266.75 17.3333333333),zos,Identical,Different,North America,Mixe-Zoque
+Zuni,POINT (251.16666666700002 35.0833333333),zun,Identical,Different,North America,Zuni
+Zapotec (Zoogocho),POINT (263.75 17.25),zpq,Identical,Different,North America,Oto-Manguean
+Abipón,POINT (299 -29),axb,Different,Different,South America,Guaicuruan
+Abkhaz,POINT (41 43.0833333333),abk,Different,Different,Eurasia,Northwest Caucasian
+Alabama,POINT (272.5833333333 32.3333333333),akz,Different,Different,North America,Muskogean
+Abenaki (Western),POINT (287.75 44),abe,Different,Different,North America,Algic
+Achagua,POINT (287.75 4.41666666667),aca,Different,Different,South America,Arawakan
+Achumawi,POINT (239 41.5),acv,Different,Different,North America,Hokan
+Achuar,POINT (284 -2.66667),acu,Different,Different,South America,Jivaroan
+Afrikaans,POINT (22 -31),afr,Different,Different,Africa,Indo-European
+Aguaruna,POINT (282 -5),agr,Different,Different,South America,Jivaroan
+Ahtna,POINT (215 62),aht,Different,Different,North America,Na-Dene
+Arikara,POINT (259.5 45.5),ari,Different,Different,North America,Caddoan
+Aleut,POINT (194 54),ale,Different,Different,North America,Eskimo-Aleut
+Algonquin,POINT (283 46),alq,Different,Different,North America,Algic
+Alyawarra,POINT (135 -22.5),aly,Different,Identical,Australia,Pama-Nyungan
+Amahuaca,POINT (287.5 -10.5),amc,Different,Identical,South America,Pano-Tacanan
+Amarakaeri,POINT (289.5 -12.5),amr,Different,Different,South America,Harakmbet
+Arrernte (Mparntwe),POINT (136 -24),aer,Different,Identical,Australia,Pama-Nyungan
+Amuesha,POINT (284.5833333333 -10.5),ame,Different,Different,South America,Arawakan
+Apache (Chiricahua),POINT (252 33.25),apm,Different,Different,North America,Na-Dene
+Apinayé,POINT (312 -5.5),apn,Different,Different,South America,Macro-Ge
+Lokono,POINT (304.8333333333 5.5),arw,Different,Different,South America,Arawakan
+Atikamekw,POINT (286 48),atj,Different,Identical,North America,Algic
+Atakapa,POINT (266.5 30),aqp,Different,Identical,North America,Atakapa
+Alutiiq,POINT (203 57),ems,Different,Different,North America,Eskimo-Aleut
+Atsugewi,POINT (239 40.75),atw,Different,Different,North America,Hokan
+Awa Pit,POINT (281.75 1.5),kwi,Different,Different,South America,Barbacoan
+Babungo,POINT (10.4166666667 6.11666666667),bav,Different,Different,Africa,Niger-Congo
+Baré,POINT (293 1),bae,Different,Different,South America,Arawakan
+Bandjalang (Casino),POINT (153 -28.9166666667),bdy,Different,Different,Australia,Pama-Nyungan
+Bemba,POINT (28.25 -10),bem,Different,Different,Africa,Niger-Congo
+Beothuk,POINT (303 48),bue,Different,Identical,North America,Beothuk
+Binukid,POINT (124.833333333 8.25),bkd,Different,Different,Papunesia,Austronesian
+Bikol,POINT (123.5 13.3333333333),bcl,Different,Different,Papunesia,Austronesian
+Biloxi,POINT (271.3333333333 30.5),bll,Different,Different,North America,Siouan
+Bunuba,POINT (125.75 -17.75),bck,Different,Identical,Australia,Bunuban
+Waimaha,POINT (289.75 0.333333333333),bao,Different,Different,South America,Tucanoan
+Baniva,POINT (292.44 5.26),bvv,Different,Different,South America,Arawakan
+Boko,POINT (3.5 10.5),bqc,Different,Different,Africa,Mande
+Bora,POINT (287.6666666667 -2.16666666667),boa,Different,Different,South America,Boran
+Bahnar,POINT (108.333333333 13.8333333333),bdq,Different,Different,Eurasia,Austro-Asiatic
+Breton,POINT (-3 48),bre,Different,Different,Eurasia,Indo-European
+Barasano,POINT (289.3333333333 -0.166666666667),bsn,Different,Different,South America,Tucanoan
+Basque,POINT (-3 43),eus,Different,Different,Eurasia,Basque
+Burushaski,POINT (74.5 36.5),bsk,Different,Different,Eurasia,Burushaski
+Buriat,POINT (108 52),bxm,Different,Different,Eurasia,Altaic
+Cacua,POINT (290 1.08333333333),cbv,Different,Different,South America,Cacua-Nukak
+Chai,POINT (35.3333333333 5.33333333333),suq,Different,Different,Africa,Eastern Sudanic
+Camsá,POINT (283 1.16666666667),kbh,Different,Different,South America,Camsá
+Capanahua,POINT (286 -7),kaq,Different,Different,South America,Pano-Tacanan
+Cashibo,POINT (284.5 -8.5),cbr,Different,Different,South America,Pano-Tacanan
+Catio,POINT (283.6666666667 7.16666666667),cto,Different,Different,South America,Choco
+Cavineña,POINT (293.5 -13.3333333333),cav,Different,Different,South America,Pano-Tacanan
+Choctaw,POINT (271.5 32.25),cho,Different,Different,North America,Muskogean
+Cebuano,POINT (124 10),ceb,Different,Different,Papunesia,Austronesian
+Chicomuceltec,POINT (267.75 15.5),cob,Different,Different,North America,Mayan
+Cherokee,POINT (276.5 35.5),chr,Different,Different,North America,Iroquoian
+Chimariko,POINT (237 41),cid,Different,Different,North America,Hokan
+Chipewyan,POINT (254 59),chp,Different,Different,North America,Na-Dene
+Nivacle,POINT (299.5 -23.5),cag,Different,Different,South America,Matacoan
+Chayahuita,POINT (283 -5.5),cbt,Different,Identical,South America,Cahuapanan
+Clallam,POINT (236.25 48.0833333333),clm,Different,Different,North America,Salishan
+Chinantec (Lealao),POINT (264.0833333333 17.3333333333),cle,Different,Different,North America,Oto-Manguean
+Chimila,POINT (286 10),cbg,Different,Different,South America,Chibchan
+Chemehuevi,POINT (244.83333333299998 34.3333333333),ute,Different,Different,North America,Uto-Aztecan
+Comanche,POINT (258.5 33.5),com,Different,Different,North America,Uto-Aztecan
+Canela,POINT (315 -7),ram,Different,Different,South America,Macro-Ge
+Cantonese,POINT (113 23),yue,Different,Different,Eurasia,Sino-Tibetan
+Cogui,POINT (286.1666666667 11),kog,Different,Different,South America,Chibchan
+Campa Pajonal Asheninca,POINT (285.75 -10.6666666667),cjo,Different,Different,South America,Arawakan
+Cree (Plains),POINT (250 54),crk,Different,Different,North America,Algic
+Chiriguano,POINT (295.6666666667 -23.6666666667),gui,Different,Different,South America,Tupian
+Carijona,POINT (287 1),cbd,Different,Identical,South America,Cariban
+Creek,POINT (275 34),mus,Different,Different,North America,Muskogean
+Cornish,POINT (-5 50.3333333333),cor,Different,Different,Eurasia,Indo-European
+Crow,POINT (252 47),cro,Different,Different,North America,Siouan
+Carapana,POINT (289.25 0.833333333333),cbc,Different,Different,South America,Tucanoan
+Carrier,POINT (236.5 53.75),crx,Different,Different,North America,Na-Dene
+Cashinahua,POINT (288.1666666667 -10.5),cbs,Different,Different,South America,Pano-Tacanan
+Catalan,POINT (2 41.75),cat,Different,Different,Eurasia,Indo-European
+Cubeo,POINT (289.5 1.33333333333),cub,Different,Different,South America,Tucanoan
+Cuiba,POINT (290 6.5),cui,Different,Different,South America,Guahiban
+Curripaco,POINT (291.5 2.5),kpc,Different,Different,South America,Arawakan
+Cuitlatec,POINT (259 17.5),cuy,Different,Different,North America,Cuitlatec
+Dakota,POINT (266.5 45),dak,Different,Different,North America,Siouan
+Desano,POINT (290.1666666667 0.833333333333),des,Different,Different,South America,Tucanoan
+Degexit'an,POINT (200 62),ing,Different,Different,North America,Na-Dene
+Digaro,POINT (96 28.4166666667),mhu,Different,Different,Eurasia,Sino-Tibetan
+Djabugay,POINT (145.583333333 -16.75),dyy,Different,Identical,Australia,Pama-Nyungan
+Djingili,POINT (134 -17.75),jig,Different,Identical,Australia,Mirndi
+Djapu,POINT (136 -12.6666666667),dwu,Different,Different,Australia,Pama-Nyungan
+Drehu,POINT (167.25 -21),dhv,Different,Different,Papunesia,Austronesian
+Danish,POINT (10 56),dan,Different,Different,Eurasia,Indo-European
+Dutch,POINT (6 52.5),nld,Different,Different,Eurasia,Indo-European
+Emberá (Northern),POINT (282.8333333333 6.83333333333),emp,Different,Different,South America,Choco
+English,POINT (0 52),eng,Different,Different,Eurasia,Indo-European
+Ese Ejja,POINT (294 -11),ese,Different,Different,South America,Pano-Tacanan
+Eyak,POINT (215 60.5),eya,Different,Different,North America,Na-Dene
+Fijian,POINT (178 -17.8333333333),fij,Different,Different,Papunesia,Austronesian
+Finnish,POINT (25 62),fin,Different,Different,Eurasia,Uralic
+Fox,POINT (277 43),sac,Different,Different,North America,Algic
+French,POINT (2 48),fra,Different,Different,Eurasia,Indo-European
+Gaelic (Scots),POINT (-4 57),gla,Different,Different,Eurasia,Indo-European
+German,POINT (10 52),deu,Different,Different,Eurasia,Indo-European
+Guahibo,POINT (291 5),guh,Different,Different,South America,Guahiban
+Gidabal,POINT (152.416666667 -28.4166666667),gih,Different,Different,Australia,Pama-Nyungan
+Guajajara,POINT (314 -5),gub,Different,Different,South America,Tupian
+Guambiano,POINT (283.3333333333 2.5),gum,Different,Different,South America,Barbacoan
+Guana,POINT (302 -22),gva,Different,Different,South America,Mascoian
+Guanano,POINT (290.5 0.833333333333),gvc,Different,Different,South America,Tucanoan
+Goajiro,POINT (288 12),guc,Different,Different,South America,Arawakan
+Greenlandic (East),POINT (320 65),kal,Different,Different,Eurasia,Eskimo-Aleut
+Greek (Modern),POINT (22 39),ell,Different,Different,Eurasia,Indo-European
+Guató,POINT (302 -17),gta,Different,Different,South America,Guató
+Guaraní,POINT (304 -26),gug,Different,Different,South America,Tupian
+Guugu Yimidhirr,POINT (144.833333333 -15),kky,Different,Different,Australia,Pama-Nyungan
+Guayabero,POINT (288 2.83333333333),guo,Different,Different,South America,Guahiban
+Haida,POINT (228 53),hai,Different,Different,North America,Haida
+Hebrew (Modern),POINT (34.8333333333 31.5),heb,Different,Different,Eurasia,Afro-Asiatic
+Hidatsa,POINT (257.5 47),hid,Different,Different,North America,Siouan
+Hiligaynon,POINT (123 10.25),hil,Different,Different,Papunesia,Austronesian
+Huambisa,POINT (282 -4),hub,Different,Different,South America,Jivaroan
+Hmong Daw,POINT (105 26),mww,Different,Different,Eurasia,Hmong-Mien
+Huitoto (Minica),POINT (286 -0.333333333333),hto,Different,Different,South America,Witotoan
+Huitoto (Muinane),POINT (289 -2.41666666667),hux,Different,Different,South America,Witotoan
+Hup,POINT (290.75 0.166666666667),jup,Different,Different,South America,Nadahup
+Huastec,POINT (260.6666666667 22.0833333333),hus,Different,Different,North America,Mayan
+Huitoto (Murui),POINT (286.5 -1),huu,Different,Different,South America,Witotoan
+Hungarian,POINT (20 47),hun,Different,Different,Eurasia,Uralic
+Hupa,POINT (236.33333333299998 41.0833333333),hup,Different,Identical,North America,Na-Dene
+Huave (San Mateo del Mar),POINT (265 16.2166666667),huv,Different,Different,North America,Huavean
+Ik,POINT (34.1666666667 3.75),ikx,Different,Different,Africa,Eastern Sudanic
+Illinois,POINT (270 40),mia,Different,Different,North America,Algic
+Indonesian,POINT (106 0),ind,Different,Different,Papunesia,Austronesian
+Iñupiaq,POINT (199 67),esi,Different,Identical,North America,Eskimo-Aleut
+Inuktitut (Quebec-Labrador),POINT (287 62),ike,Different,Different,North America,Eskimo-Aleut
+Irish,POINT (-8 53),gle,Different,Different,Eurasia,Indo-European
+Italian,POINT (12 43),ita,Different,Different,Eurasia,Indo-European
+Ixcatec,POINT (262.8333333333 17.8333333333),ixc,Different,Different,North America,Oto-Manguean
+Jivaro,POINT (282 -2.5),jiv,Different,Identical,South America,Jivaroan
+Ju|'hoan,POINT (21 -19),ktz,Different,Different,Africa,Kxa
+Karajá,POINT (309.6666666667 -10),kpj,Different,Identical,South America,Macro-Ge
+Kaurna,POINT (138.5 -34.25),zku,Different,Identical,Australia,Pama-Nyungan
+Kashmiri,POINT (76 34),kas,Different,Different,Eurasia,Indo-European
+K'ekchí,POINT (270.1666666667 16),kek,Different,Different,North America,Mayan
+Kewa,POINT (143.833333333 -6.5),kew,Different,Different,Papunesia,Trans-New Guinea
+Kangiryuarmiut,POINT (226.25 68.3333333333),ikt,Different,Different,North America,Eskimo-Aleut
+Kirghiz,POINT (75 42),kir,Different,Different,Eurasia,Altaic
+Kickapoo,POINT (276 42.25),kic,Different,Different,North America,Algic
+Karankawa,POINT (263 28),zkk,Different,Identical,North America,Karankawa
+Klamath,POINT (238.5 42.5),kla,Different,Different,North America,Penutian
+Kalispel,POINT (243 48),fla,Different,Identical,North America,Salishan
+Kalanga,POINT (27.5 -20.5),kck,Different,Different,Africa,Niger-Congo
+Kugu Nganhcara,POINT (142 -14.4166666667),uwa,Different,Different,Australia,Pama-Nyungan
+Kannada,POINT (76 14),kan,Different,Different,Eurasia,Dravidian
+Kaingang,POINT (308 -26),kgp,Different,Different,South America,Macro-Ge
+Koasati,POINT (274.8333333333 34.8333333333),cku,Different,Different,North America,Muskogean
+Korean,POINT (128 37.5),kor,Different,Different,Eurasia,Korean
+Karachay-Balkar,POINT (42 43.5),krc,Different,Different,Eurasia,Altaic
+Karok,POINT (237 41.6666666667),kyh,Different,Identical,North America,Hokan
+Keresan (Santa Ana),POINT (253.33333333299998 35.4166666667),kee,Different,Identical,North America,Keresan
+Kutchin,POINT (214 67),gwi,Different,Different,North America,Na-Dene
+Kuna,POINT (282.6666666667 8),kvn,Different,Different,South America,Chibchan
+Kutenai,POINT (244 49.5),kut,Different,Different,North America,Kutenai
+Kawaiisu,POINT (242.5 36),xaw,Different,Different,North America,Uto-Aztecan
+Kxoe,POINT (22.5 -17.5),xuu,Different,Identical,Africa,Khoe-Kwadi
+Koyukon,POINT (205 65),koy,Different,Different,North America,Na-Dene
+Lao,POINT (103 18),lao,Different,Different,Eurasia,Tai-Kadai
+Lushootseed,POINT (238 48),lut,Different,Different,North America,Salishan
+Malagasy,POINT (47 -20),plt,Different,Different,Africa,Austronesian
+Mapudungun,POINT (288 -38),arn,Different,Different,South America,Araucanian
+Macaguán,POINT (288.6666666667 6.5),mbn,Different,Different,South America,Guahiban
+Machiguenga,POINT (287.3333333333 -12),mcb,Different,Different,South America,Arawakan
+Macuna,POINT (289.8333333333 -0.333333333333),myy,Different,Different,South America,Tucanoan
+Mixe (Coatlán),POINT (264.3333333333 16.9166666667),mco,Different,Different,North America,Mixe-Zoque
+Miwok (Central Sierra),POINT (239.66666666700002 38),csm,Different,Different,North America,Penutian
+Mocoví,POINT (299.5 -28),moc,Different,Different,South America,Guaicuruan
+Mahican,POINT (286.5 42.6666666667),xpq,Different,Different,North America,Algic
+Micmac,POINT (297 45),mic,Different,Different,North America,Algic
+Miskito,POINT (276.3333333333 14),miq,Different,Different,North America,Misumalpan
+Mizo,POINT (92.8333333333 23.1666666667),lus,Different,Different,Eurasia,Sino-Tibetan
+Mixtec (San Juan Colorado),POINT (262 16.5),mjc,Different,Different,North America,Oto-Manguean
+Miwok (Bodega),POINT (237 38.3333333333),csi,Different,Different,North America,Penutian
+Maranungku,POINT (130 -13.6666666667),zmr,Different,Identical,Australia,Western Daly
+Mandarin,POINT (110 34),cmn,Different,Different,Eurasia,Sino-Tibetan
+Maidu (Northeast),POINT (239.33333333299998 40),nmu,Different,Different,North America,Penutian
+Moca,POINT (35.5 7.58333333333),moy,Different,Different,Africa,Afro-Asiatic
+Moghol,POINT (62 35),mhj,Different,Different,Eurasia,Altaic
+Mohawk,POINT (285.75 43.5),moh,Different,Identical,North America,Iroquoian
+Movima,POINT (294.3333333333 -13.8333333333),mzp,Different,Different,South America,Movima
+Murrinh-Patha,POINT (129.666666667 -14.6666666667),mwf,Different,Identical,Australia,Southern Daly
+Mapoyo,POINT (293 6),mcg,Different,Different,South America,Cariban
+Martuthunira,POINT (116.5 -20.8333333333),vma,Different,Different,Australia,Pama-Nyungan
+Miwok (Southern Sierra),POINT (240 37.5),skd,Different,Different,North America,Penutian
+Montagnais,POINT (295 52),moe,Different,Different,North America,Algic
+Barí,POINT (287 9),mot,Different,Different,South America,Chibchan
+Massachusett,POINT (289 42.5),wam,Different,Different,North America,Algic
+Muinane,POINT (287.5 -1),bmr,Different,Different,South America,Boran
+Mutsun,POINT (238.5 36.8333333333),css,Different,Different,North America,Penutian
+Mundurukú,POINT (302 -7),myu,Different,Identical,South America,Tupian
+Miwok (Lake),POINT (237.33333333299998 38.9166666667),lmw,Different,Different,North America,Penutian
+Miwok (Northern Sierra),POINT (239.33333333299998 38.3333333333),nsq,Different,Identical,North America,Penutian
+Miwok (Plains),POINT (239 38),pmw,Different,Identical,North America,Penutian
+Mangarrayi,POINT (133.5 -14.6666666667),mpc,Different,Different,Australia,Mangarrayi-Maran
+Mayo,POINT (252 26),mfy,Different,Different,North America,Uto-Aztecan
+Matsés,POINT (286.75 -5.41666666667),mcf,Different,Different,South America,Pano-Tacanan
+Mazatec (Chiquihuitlán),POINT (263.0833333333 17.75),maq,Different,Different,North America,Oto-Manguean
+Natchez,POINT (268.6666666667 31.75),ncz,Different,Identical,North America,Natchez
+Navajo,POINT (250.62 36.33),nav,Different,Identical,North America,Na-Dene
+Ngäbere,POINT (278 8.66666666667),gym,Different,Different,North America,Chibchan
+Ndjébbana,POINT (134.116666667 -12.1666666667),djj,Different,Identical,Australia,Mangrida
+Nepali,POINT (85 28),npi,Different,Different,Eurasia,Indo-European
+Nez Perce,POINT (244 46),nez,Different,Identical,North America,Penutian
+Ngiyambaa,POINT (145.5 -31.75),wyb,Different,Identical,Australia,Pama-Nyungan
+Ngadjumaja,POINT (123.833333333 -32.3333333333),nju,Different,Identical,Australia,Pama-Nyungan
+Ngandi,POINT (135 -13.8333333333),nid,Different,Different,Australia,Gunwinyguan
+Nahuatl (Huauchinango),POINT (261.9166666667 20.1666666667),ncj,Different,Different,North America,Uto-Aztecan
+Nahuatl (Xalitla),POINT (260.5 18),ngu,Different,Different,North America,Uto-Aztecan
+Nyungar,POINT (122 -33.75),nys,Different,Different,Australia,Pama-Nyungan
+Nkore-Kiga,POINT (29.8333333333 -0.916666666667),cgg,Different,Different,Africa,Niger-Congo
+Ngarluma,POINT (117.5 -20.8333333333),nrl,Different,Different,Australia,Pama-Nyungan
+Nengone,POINT (168 -21.5),nen,Different,Different,Papunesia,Austronesian
+Norwegian,POINT (8 61),nor,Different,Different,Eurasia,Indo-European
+Nharo,POINT (20.5 -22.3333333333),nhr,Different,Different,Africa,Khoe-Kwadi
+Naskapi,POINT (290 56),nsk,Different,Different,North America,Algic
+Nisenan,POINT (239 39),nsz,Different,Different,North America,Penutian
+Ngaanyatjarra,POINT (126.5 -26),ntj,Different,Different,Australia,Pama-Nyungan
+Nunggubuyu,POINT (135.666666667 -13.75),nuy,Different,Identical,Australia,Gunwinyguan
+Nukak,POINT (288.5 2.5),mbr,Different,Different,South America,Cacua-Nukak
+Nung (in Vietnam),POINT (106.416666667 21.9166666667),nut,Different,Different,Eurasia,Tai-Kadai
+Nuuchahnulth,POINT (233.33333333299998 49.6666666667),nuk,Different,Different,North America,Wakashan
+Nyawaygi,POINT (146.166666667 -19),nyt,Different,Different,Australia,Pama-Nyungan
+Ocaina,POINT (288.25 -2.75),oca,Different,Different,South America,Witotoan
+Ojibwe (Minnesota),POINT (267.5 47.6666666667),ciw,Different,Identical,North America,Algic
+Oneida,POINT (284.3333333333 43),one,Different,Identical,North America,Iroquoian
+Onondaga,POINT (283.8333333333 42.75),ono,Different,Identical,North America,Iroquoian
+Osage,POINT (266 37),osa,Different,Different,North America,Siouan
+Oromo (West-Central),POINT (37 9),gaz,Different,Different,Africa,Afro-Asiatic
+Panjabi,POINT (74 31),pan,Different,Different,Eurasia,Indo-European
+Poqomam,POINT (269.5 14.6666666667),poc,Different,Different,North America,Mayan
+Pemon,POINT (298 5.33333333333),aoc,Different,Different,South America,Cariban
+Piaroa,POINT (293 5),pid,Different,Different,South America,Sáliban
+Pintupi,POINT (129 -23),piu,Different,Identical,Australia,Pama-Nyungan
+Pipil,POINT (270.4166666667 13.8333333333),ppl,Different,Different,North America,Uto-Aztecan
+Piro,POINT (286.5 -11),pib,Different,Different,South America,Arawakan
+Pitjantjatjara,POINT (130 -26),pjt,Different,Identical,Australia,Pama-Nyungan
+Paakantyi,POINT (142.5 -32.5),drl,Different,Identical,Australia,Pama-Nyungan
+Playero,POINT (289 7),gob,Different,Different,South America,Guahiban
+Pomo (Eastern),POINT (237.33333333299998 39),peb,Different,Different,North America,Hokan
+Pangasinan,POINT (120.333333333 15.9166666667),pag,Different,Different,Papunesia,Austronesian
+Paiute (Northern),POINT (242 42),pao,Different,Different,North America,Uto-Aztecan
+Polish,POINT (20 52),pol,Different,Different,Eurasia,Indo-European
+Portuguese,POINT (-8 39),por,Different,Different,Eurasia,Indo-European
+Powhatan,POINT (283.5 37.3333333333),pim,Different,Different,North America,Algic
+Piapoco,POINT (290.5 4),pio,Different,Different,South America,Arawakan
+Popoloca (San Juan Atzingo),POINT (263.5833333333 18.1666666667),poe,Different,Different,North America,Oto-Manguean
+Passamaquoddy-Maliseet,POINT (293 45),pqm,Different,Different,North America,Algic
+Popoloca (San Vicente Coyotepec),POINT (262.1666666667 18.25),pbf,Different,Different,North America,Oto-Manguean
+Puinave,POINT (292 4),pui,Different,Different,South America,Puinave
+Quechua (Ancash),POINT (282.5 -8.5),qxa,Different,Different,South America,Quechuan
+Qawasqar,POINT (285 -49),alc,Different,Different,South America,Alacalufan
+Quechua (Cajamarca),POINT (281.5 -7),qvc,Different,Different,South America,Quechuan
+Quechua (Ecuadorean),POINT (281 -1),qug,Different,Different,South America,Quechuan
+Rapanui,POINT (250.633333333 -27.1166666667),rap,Different,Different,Papunesia,Austronesian
+Resígaro,POINT (288.5 -2.41666666667),rgr,Different,Different,South America,Arawakan
+Retuarã,POINT (289.3333333333 -0.5),tnc,Different,Different,South America,Tucanoan
+Romanian,POINT (25 46),ron,Different,Different,Eurasia,Indo-European
+Salinan,POINT (239 36),sln,Different,Different,North America,Hokan
+Sáliba (in Colombia),POINT (290 6),slc,Different,Different,South America,Sáliban
+Southeast Ambrym,POINT (168.216666667 -16.3),tvk,Different,Different,Papunesia,Austronesian
+Secoya,POINT (284 -0.333333333333),sey,Different,Different,South America,Tucanoan
+Selknam,POINT (290 -53),ona,Different,Different,South America,Chonan
+Shipibo-Konibo,POINT (285 -7.5),shp,Different,Different,South America,Pano-Tacanan
+Shilluk,POINT (31.75 9.66666666667),shk,Different,Different,Africa,Eastern Sudanic
+Shoshone,POINT (246 41),shh,Different,Different,North America,Uto-Aztecan
+Shasta,POINT (237.33333333299998 41.8333333333),sht,Different,Identical,North America,Hokan
+Shawnee,POINT (277 40),sjw,Different,Different,North America,Algic
+Slave,POINT (235 67),den,Different,Different,North America,Na-Dene
+Slavey,POINT (240 60),xsl,Different,Different,North America,Na-Dene
+Seneca,POINT (282.5 42.5),see,Different,Identical,North America,Iroquoian
+Spanish,POINT (-4 40),spa,Different,Different,Eurasia,Indo-European
+Spokane,POINT (242.25 47.6666666667),spo,Different,Different,North America,Salishan
+Siriano,POINT (289.8333333333 0.75),sri,Different,Different,South America,Tucanoan
+Salish (Samish Straits),POINT (237.41666666700002 48.5833333333),str,Different,Different,North America,Salishan
+Mayangna,POINT (275.5 13),yan,Different,Different,North America,Misumalpan
+Svan,POINT (42.5 43),sva,Different,Different,Eurasia,Kartvelian
+Tacana,POINT (292 -13.5),tna,Different,Different,South America,Pano-Tacanan
+Tagalog,POINT (121 15),tgl,Different,Different,Papunesia,Austronesian
+Tariana,POINT (290.8333333333 1),tae,Different,Different,South America,Arawakan
+Tehuelche,POINT (292 -48),teh,Different,Different,South America,Chonan
+Thai,POINT (101 16),tha,Different,Different,Eurasia,Tai-Kadai
+Thompson,POINT (238.25 49.75),thp,Different,Identical,North America,Salishan
+Ticuna,POINT (289.5 -4),tca,Different,Different,South America,Ticuna
+Telefol,POINT (141.75 -5),tlf,Different,Different,Papunesia,Trans-New Guinea
+Tunebo,POINT (287.75 6.75),tuf,Different,Different,South America,Chibchan
+Tanana (Lower),POINT (210 65),taa,Different,Different,North America,Na-Dene
+Toba,POINT (301 -26.5),tob,Different,Different,South America,Guaicuruan
+Tol,POINT (273 14.6666666667),jic,Different,Different,North America,Tol
+Totonac (Sierra),POINT (262.5833333333 19.9166666667),tos,Different,Different,North America,Totonacan
+Totonac (Papantla),POINT (262.6666666667 20.3333333333),top,Different,Different,North America,Totonacan
+Tapieté,POINT (298.3333333333 -19.75),tpj,Different,Different,South America,Tupian
+Teribe,POINT (277.3333333333 9.33333333333),tfr,Different,Different,North America,Chibchan
+Trique (Chicahuaxtla),POINT (262.1666666667 17.1666666667),trs,Different,Different,North America,Oto-Manguean
+Tausug,POINT (121 6),tsg,Different,Different,Papunesia,Austronesian
+Tümpisa Shoshone,POINT (243 37),par,Different,Different,North America,Uto-Aztecan
+Tsimshian (Coast),POINT (231 52.5),tsi,Different,Different,North America,Tsimshianic
+Tewa (San Juan Pueblo),POINT (253.91666666700002 36.0833333333),tew,Different,Different,North America,Kiowa-Tanoan
+Tswana,POINT (26 -24),tsn,Different,Different,Africa,Niger-Congo
+Tatuyo,POINT (289.5 0.416666666667),tav,Different,Different,South America,Tucanoan
+Tubar,POINT (252 27),tbu,Different,Different,North America,Uto-Aztecan
+Tunica,POINT (269 32.6666666667),tun,Different,Identical,North America,Tunica
+Tupi,POINT (324 -6),tpn,Different,Different,South America,Tupian
+Turkish,POINT (35 39),tur,Different,Different,Eurasia,Altaic
+Tuscarora,POINT (282.5 36),tus,Different,Different,North America,Iroquoian
+Tutchone (Northern),POINT (223 63),ttm,Different,Different,North America,Na-Dene
+Tuyuca,POINT (289.9166666667 0.5),tue,Different,Different,South America,Tucanoan
+Tiwa (Northern),POINT (254.5 36.5),twf,Different,Different,North America,Kiowa-Tanoan
+Totonac (Xicotepec de Juárez),POINT (262.1666666667 20.4166666667),too,Different,Different,North America,Totonacan
+Uradhi,POINT (142.416666667 -11.9166666667),urf,Different,Different,Australia,Pama-Nyungan
+Urubú-Kaapor,POINT (313.5 -2.33333333333),urb,Different,Identical,South America,Tupian
+Wambaya,POINT (135.75 -18.6666666667),wmb,Different,Identical,Australia,Mirndi
+Wappo,POINT (237.5 38.5),wao,Different,Different,North America,Wappo-Yukian
+Wayampi,POINT (308 1),oym,Different,Different,South America,Tupian
+Wichí,POINT (297.4166666667 -22.5),mzh,Different,Different,South America,Matacoan
+Welsh,POINT (-3 52),cym,Different,Different,Eurasia,Indo-European
+Wembawemba,POINT (144 -35.3333333333),xww,Different,Different,Australia,Pama-Nyungan
+Wichita,POINT (262.6666666667 33.3333333333),wic,Different,Different,North America,Caddoan
+Wintu,POINT (237.5 41),wnw,Different,Identical,North America,Penutian
+Wirangu,POINT (134 -32),wgu,Different,Different,Australia,Pama-Nyungan
+Wiyot,POINT (235.83333333299998 40.8333333333),wiy,Different,Different,North America,Algic
+Wik Munkan,POINT (141.75 -13.9166666667),wim,Different,Different,Australia,Pama-Nyungan
+Winnebago,POINT (271.5 43.5),win,Different,Identical,North America,Siouan
+Warao,POINT (298.3333333333 9.33333333333),wba,Different,Different,South America,Warao
+Wardaman,POINT (131 -15.5),wrr,Different,Different,Australia,Yangmanic
+Warlpiri,POINT (132.333333333 -20),wbp,Different,Identical,Australia,Pama-Nyungan
+Wathawurrung,POINT (144 -38),wth,Different,Different,Australia,Pama-Nyungan
+Woiwurrung,POINT (145.5 -37.5),wyi,Different,Different,Australia,Pama-Nyungan
+Xârâcùù,POINT (166 -21.6666666667),ane,Different,Different,Papunesia,Austronesian
+Xerénte,POINT (311.8333333333 -10),xer,Different,Different,South America,Macro-Ge
+Xokleng,POINT (310 -24.5),xok,Different,Identical,South America,Macro-Ge
+Yahgan,POINT (292 -55),yag,Different,Different,South America,Yámana
+Yana,POINT (238 40.5),ynn,Different,Identical,North America,Hokan
+Yucuna,POINT (289 -0.75),ycn,Different,Different,South America,Arawakan
+Yir Yoront,POINT (141.833333333 -14.8333333333),yyr,Different,Identical,Australia,Pama-Nyungan
+Yuki,POINT (236.5 39.6666666667),yuk,Different,Different,North America,Wappo-Yukian
+Yup'ik (Central),POINT (200 59.5),esu,Different,Different,North America,Eskimo-Aleut
+Yuruti,POINT (289.5833333333 1),yui,Different,Different,South America,Tucanoan
+Yukulta,POINT (138.833333333 -17.3333333333),gcd,Different,Identical,Australia,Tangkic
+Yupik (Siberian),POINT (187 65),ess,Different,Different,Eurasia,Eskimo-Aleut
+Yorta Yorta,POINT (146 -36),xyy,Different,Different,Australia,Pama-Nyungan
+Zapotec (Mitla),POINT (263.75 16.8),zaw,Different,Different,North America,Oto-Manguean
+Popoluca (Sierra),POINT (264.8333333333 18.3333333333),poi,Different,Different,North America,Mixe-Zoque
+Zulu,POINT (30 -30),zul,Different,Different,Africa,Niger-Congo

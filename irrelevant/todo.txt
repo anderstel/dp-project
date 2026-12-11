@@ -1,0 +1,62 @@
+TO DO!
+
+OTHER WAYS TO EXPLORE DATA? not enough time...
+Future ideas:
+- use latitude and longitude as conditionals for plotting?
+- introduce subfamilies?
+-
+
+DONE Find out how to get language family from glottolog
+
+    columns present in both WALS and glottolog: macroarea, longitude, latitude. keep all? compare between? just pick one and go with that?
+    - for now I will stick with the glottolog macroarea, longitude, latitude, and family. but that's arbitrary.
+
+DONE Find out how to visually connect languages of the same family
+
+DONE Find out how to change the colors on geopandas
+
+Data cleaning
+DONE -Change family so that instead of filling with whitespace, it fills with the language's own name. We don't want one family called '' that contains all isolates; that doesn't make sense
+
+KEEP IN MIND:
+- languages with no iso code or duplicate iso codes are not removed for the sake of the first table. but in order to join them with the other data (langauge family, macroarea) these duplicates are removed
+- wals gdfs are merged by name now
+
+MAP^^^:
+- reorder it so family map comes first, then the others will be on top by default.
+- pick colors, make less ugly
+    - do one layer per feature, find ways to combine transparent colors so they make new ones
+    - or, alternately, form a new df with one fourway column, and plot that with four colors (clearer for perception I think)
+- LABELS: DON'T LET THEM BE UGLY
+
+PLOT:
+- title for heatmap
+- lbaels
+
+MACROAREA GRAPH: DONE
+    TO DO: apply it to the correct data
+
+DOUBLE CHECK: Fixed the fact that there is a family named "other" (still not sure if it worked, because of case sensitivity)
+
+CLEAN EVERYTHING UP: IT's UGLY
+
+MAKE ONE DOCUMENT WHERE IT CAN ALL BE ACCESSED
+
+---
+---
+
+
+
+-The 2x2 vocabulary distribution heatmap shows that it was most common for a language in this sample to have three distinct words for "finger", "hand", and "arm" (English being a great example of this); 309 languages fall into this category. The second most common was having no arm-hand distinction, but a separate word for "finger"; the other two combinations are very uncommon, although there are indeed 15 languages documented in this sample that use one word to mean "finger", "hand", and "arm."
+
+- The bar plot shows a few different things. One thing that is immediately visible is that most of the languages in this sample originate in the Americas, especially North America. This is something to keep in mind about the data.
+Looking at each lefthand-bar, you can see that it was by far more common to have different words for 'finger and hand' across all areas (represented by more blue), except for Australia, where a noticeably larger group of languages had no finger-hand vocabulary distinction.
+
+- The map:
+each colored dot represents a language; not necessarily the only location in which that language is spoken, but an approximate location from where it originates, or where the data on that language was recorded (I'm assuming this to be the case, but check wals.info to be certain where the point locations are sourced from).
+The gray circle around each language can be hovered over to highlight the entire language family that the language is in. The language family layer can be toggled off if desired in the layers menu (accessed with the layers icon on the upper right).
+
+Hover over a colored language dot to see the language name and the corresponding finger-hand-arm vocabulary, which is also indicated by color. Each finger-hand-arm vocabulary configuration is colored differently, which gives an overview of where in the world the least and most common vocab configurations come from.
+
+
+I'm sorry the pngs and their captions and the map are all separate from each other; I tried to put paragraph captions under the plots but couldn't figure it out in time, and the map html comes as the output from the gdf.explore() function.
